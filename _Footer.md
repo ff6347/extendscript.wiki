@@ -1,0 +1,18 @@
+This wiki is maintained by:  
+[fabiantheblind](http://fabiantheblind.github.com)  
+Collaborators:  
+- [PDXIII](https://github.com/PDXIII)  
+- [skaim](https://github.com/skaim)  
+- [FerdinandP](https://github.com/FerdinandP)  
+- [ce0311](https://github.com/ce0311)  
+- [natael](https://github.com/natael)  
+- [OliverMatelowski](https://github.com/OliverMatelowski)  
+- [marche](https://github.com/marche)  
+- [AnitaMei](https://github.com/AnitaMei)  
+- [praktischend](https://github.com/praktischend)  
+- [monkian](https://github.com/monkian)  
+- [adinaradke](https://github.com/adinaradke)  
+- [Flave](https://github.com/Flave)
+- [coerv](https://github.com/coerv)  
+- [schlompf](https://github.com/schlompf)  
+- [felixharle](https://github.com/felixharle)
