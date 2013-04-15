@@ -118,3 +118,11 @@ This means you can create a JSON object with the right syntax and than inject it
             }
         }
 ```
+
+Some useful code when working with lots of documents or developing scripts that creates documents.  
+
+Revert:  
+
+```js
+    app.documents.everyItem().revert()
+```
