@@ -19,7 +19,6 @@
 - [[Functions]]  
 - [[Recursive Functions]]  
 - [[The ID Scripting DOM]]  
-- [[ExtendScript]]  
 - [[Inspect Properties]]  
 
 ###ExtendScript  
@@ -31,6 +30,7 @@
 
 ###InDesign  
 
+- [[ExtendScript in InDesign]]  
 - [[app]]  
 - [[Documents]]  
 - [[Pages And Margins]]  
