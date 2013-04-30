@@ -5,7 +5,7 @@
 - [[Tools]]  
 - [[First Session]]  
 
-##Javascript
+###Javascript
 
 - [[Comments]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
@@ -22,9 +22,13 @@
 - [[ExtendScript]]  
 - [[Inspect Properties]]  
 
-##ExtendScript  
+###ExtendScript  
 
-##InDesign  
+- [[Read In JSON From File And Eval]]  
+- [[ScriptUI Resource Strings]]  
+- [[Create And Read Files]]  
+
+###InDesign  
 
 - [[app]]  
 - [[Documents]]  
@@ -55,7 +59,4 @@
 - [[Duplicate And Transform]]  
 - [[Includes]]  
 - [[Storing Data In A Target Engine]]  
-- [[Create And Read Files]]  
-- [[Read In JSON From File And Eval]]  
 - [[Delay And View]]  
-- [[ScriptUI Resource Strings]]  
