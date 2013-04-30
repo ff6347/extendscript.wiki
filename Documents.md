@@ -118,3 +118,18 @@ This means you can create a JSON object with the right syntax and than inject it
             }
         }
 ```
+
+Some useful code when working with lots of documents or developing scripts that creates documents.  
+
+Revert to last version:  
+
+```js
+    app.documents.everyItem().revert()
+```
+
+Close all open documents:  
+
+```js
+    // Like Uncle Ben saz: "With great power comes great responsability!"
+    app.documents.everyItem().close(SaveOptions.NO);
+```
