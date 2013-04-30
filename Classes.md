@@ -1,5 +1,6 @@
 Here is an Example of a [Debugger Class](https://gist.github.com/4278820)  
   
+Achtung! Classes work in Javascript but the File object used is a Extendscript thing that does not work Javascript.  
 ```js
     /**
      * This is a debugger class for creating files with infos about stuff
