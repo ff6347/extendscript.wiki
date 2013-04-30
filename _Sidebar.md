@@ -5,7 +5,7 @@
 - [[Tools]]  
 - [[First Session]]  
 
-###Javascript
+###JavaScript
 
 - [[Comments]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
