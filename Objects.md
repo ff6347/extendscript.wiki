@@ -29,18 +29,20 @@
 
 
 ####Looping Objects  
-The `for(var key in object)` can be used to loop objects. Here the key is not but can be an index. Important is - it also can be the name of an property.
+The `for(var key in object)` can be used to loop objects. Here the key is not but can be an index. Important is - it also can be the name of an property. Don't use these loops an Arrays! Have a look at this [stackoverflow](http://stackoverflow.com/questions/1107681/javascript-hiding-prototype-methods-in-for-loop)  
 
 ```js
-    var o = {
+    var obj = {
         "a":"Hello World",
         "b":5.5,
         "c":true,
         "x":[1,2,3]
     };//Object  
 
-    for ( var key in o ){ 
+    for ( var key in obj ){ 
+         if (obj.hasOwnProperty(key)){
         alert( key );
+      }
     }  
-    alert(o["a"]);
+    alert(obj["a"]);
 ```
