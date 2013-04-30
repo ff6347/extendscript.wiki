@@ -1,7 +1,7 @@
 ###includes  
 [[graphicline.png]]
-To include files you need to save these to scripts with the mentioned names at the same location in the scripts panel or it wont work.  
-The first file called includeme.jsx  
+To include files you need to save these to scripts with the mentioned names at the same location or it wont work.  
+__The first file called includeme.jsx__  
 
 
 
@@ -36,7 +36,7 @@ The first file called includeme.jsx
 
 
 
-Now the second file called includehere.jsx  
+__Now the second file called includehere.jsx__  
 
 
 
