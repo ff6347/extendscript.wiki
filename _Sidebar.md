@@ -4,6 +4,9 @@
 - [[References And Links]]  
 - [[Tools]]  
 - [[First Session]]  
+
+##Javascript
+
 - [[Comments]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
 - [[Variables And Operations]]  
@@ -18,6 +21,11 @@
 - [[The ID Scripting DOM]]  
 - [[ExtendScript]]  
 - [[Inspect Properties]]  
+
+##ExtendScript  
+
+##InDesign  
+
 - [[app]]  
 - [[Documents]]  
 - [[Pages And Margins]]  
