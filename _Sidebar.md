@@ -27,7 +27,7 @@
 - [[Read In JSON From File And Eval]]  
 - [[ScriptUI Resource Strings]]  
 - [[Create And Read Files]]  
-- [[Include JSX]]  
+- [[Includes JSX]]  
 
 ###InDesign  
 
