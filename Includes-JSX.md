@@ -49,4 +49,6 @@ Now the second file called includehere.jsx
      */
     #include "includeme.jsx"
     
+    // the variable data is in the included file
+    alert ("This is the included data:\n" + data.toSource());
 ```
