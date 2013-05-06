@@ -30,8 +30,8 @@ have a deeper look into layers and their props here:
     var columns_gutter = 5;
     /* Create a doc with some properties */
     var doc = app.documents.add({
-        facingPages : false,
         documentPreferences:{
+            facingPages : false,
             pageWidth     : pw,
             pageHeight     : ph
             },
@@ -100,5 +100,4 @@ have a deeper look into layers and their props here:
     };
 ```
   
-
 
