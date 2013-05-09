@@ -28,7 +28,7 @@
 - [[Script UI]]  
 - [[Script UI Resource Strings]]  
 - [[Script UI Event Listener]]  
-- 
+
 ###InDesign  
 
 - [[ExtendScript in InDesign]]  
