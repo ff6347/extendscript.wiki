@@ -17,12 +17,12 @@ Have a look [at jongwares JavaScript Reference Guide here -->](http://jongware.m
      * by the size of the text
      * Third: the text that appears on the button
      */
-    win.button = win.add ("button", undefined, "Button");
+    win.button = win.add ('button', undefined, "Button");
     /**
      * now add the event listener to the action 'click' and pass 'k'
      * as the pressed keys 
      */
-    win.button.addEventListener ("click", function (k) {
+    win.button.addEventListener ('click', function (k) {
           if (k.shiftKey) {
           alert("foo"); // shift is clicked
           }else{
