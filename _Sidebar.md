@@ -24,9 +24,10 @@
 ###ExtendScript  
 
 - [[Read In JSON From File And Eval]]  
-- [[ScriptUI Resource Strings]]  
 - [[Create And Read Files]]  
 - [[Includes JSX]]  
+- [[Script UI]]  
+- [[ScriptUI Resource Strings]]  
 
 ###InDesign  
 
