@@ -26,8 +26,9 @@
 - [[Create And Read Files]]  
 - [[Includes JSX]]  
 - [[Script UI]]  
-- [[ScriptUI Resource Strings]]  
-
+- [[Script UI Resource Strings]]  
+- [[Script UI Event Listener]]  
+- 
 ###InDesign  
 
 - [[ExtendScript in InDesign]]  
