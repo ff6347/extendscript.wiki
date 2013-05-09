@@ -3,7 +3,6 @@
 - [[How To Install And Run Scripts]]  
 - [[References And Links]]  
 - [[Tools]]  
-- [[First Session]]  
 
 ###JavaScript
 
