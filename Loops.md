@@ -120,3 +120,14 @@ The third kind of loop the `for(var key in object)` can be used to loop objects.
     }  
     alert(obj["a"]);
 ```
+
+####Strange Looping  
+You can also create for loops like the following one. But you wont see this very often.  
+
+```js
+    var i =0;
+    var counter = 5
+    for(i;i < 5;i++,counter++){
+      alert(counter);    
+    }
+```
