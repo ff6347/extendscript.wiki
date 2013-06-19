@@ -27,9 +27,9 @@
 - [[Includes JSX]]  
 
 ###[[Script UI]]  
-- 
-- [[Resource Strings]]  
-- [[Event Listener]]  
+
+- [[Script UI Resource Strings]]  
+- [[Script UI Event Listener]]  
 - [[Progress And Delay]]  
 
 ###InDesign  
