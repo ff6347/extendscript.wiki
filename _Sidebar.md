@@ -25,9 +25,12 @@
 - [[Read In JSON From File And Eval]]  
 - [[Create And Read Files]]  
 - [[Includes JSX]]  
-- [[Script UI]]  
-- [[Script UI Resource Strings]]  
-- [[Script UI Event Listener]]  
+
+###[[Script UI]]  
+- 
+- [[Resource Strings]]  
+- [[Event Listener]]  
+- [[Progress And Delay]]  
 
 ###InDesign  
 
