@@ -1,19 +1,20 @@
 This is a simple script that demonstrates how to use progress bars and have some delay with that. Originally assembled for this [stackoverflow](http://stackoverflow.com/questions/17175341/javascript-extendscript-scriptui-temporary-window-message/17184725#17184725).  
 
 ```js
-    main();
+    main(); // main function everything happens in here
     function main(){
-          var progress_win = new Window ("palette");
-    var progress = progress_bar(progress_win, 2, 'Doing Something. Please be patient');
-        delay(1);
-          progress.value = progress.value+1;
-        delay(1);
-        progress.parent.close();
+          var progress_win = new Window ("palette"); // creste new palette
+    var progress = progress_bar(progress_win, 2, 'Doing Something. Please be patient'); // call the pbar function
+        delay(1); // wait a second
+          progress.value = progress.value+1; // update the progressbar
+        delay(1); // wait another second
+        progress.parent.close(); // close the palette
+        return 0; // we are done
         }
     // delay function found here
     //found here http://www.wer-weiss-was.de/theme157/article1143593.html
       function delay(prmSec){
-      prmSec *= 1000;
+      prmSec *= 1000; // Dates work in milliseconds
       var eDate = null;
       var eMsec = 0;
       var sDate = new Date();
@@ -31,11 +32,11 @@ This is a simple script that demonstrates how to use progress bars and have some
      * @return {[type]}      [description]
      */
     function progress_bar (w, stop, labeltext) {
-    var txt = w.add('statictext',undefined,labeltext);
-    var pbar = w.add ("progressbar", undefined, 1, stop);
-    pbar.preferredSize = [300,20];
-    w.show ();
-    return pbar;
+    var txt = w.add('statictext',undefined,labeltext); // add some text to the window
+    var pbar = w.add ("progressbar", undefined, 1, stop);// add the bar
+    pbar.preferredSize = [300,20];// set the size
+    w.show ();// show it
+    return pbar; // return it for further use
     }
 ```
 
