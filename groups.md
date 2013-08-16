@@ -1,3 +1,9 @@
+##Create Groups  
+coming soon…  
+
+##Find Groups
+Here you can see how to find groups in a document.  
+
 This was written for this [stackoverflow](http://stackoverflow.com/questions/17685388/selecting-textframes-inside-of-a-group-in-indesign-cs6) question.  
 
 ```js
