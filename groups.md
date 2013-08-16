@@ -23,3 +23,16 @@ This was written for this [stackoverflow](http://stackoverflow.com/questions/176
     tf_ingroup_counter+ " hidden in groups"
   );
 ```
+
+Jongware had also an answer to this question that is even better.  
+
+```js
+allframes = app.activeDocument.allPageItems;
+textframes = [];
+for (i=0; i<allframes.length; i++)
+{
+    if (allframes[i] instanceof TextFrame)
+        textframes.push(allframes[i]);
+}
+alert (textframes.length);
+```
