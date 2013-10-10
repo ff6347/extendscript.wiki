@@ -6,7 +6,8 @@ These are some references to get you started. There are more but this is already
 - [Jongware IDJS Help](http://www.jongware.com/idjshelp.html) As mentioned in the [[First Session]], jongware hacked the ESTK and extracted all info as a neat .chm package.  
 - [Jongware IDGrep Help](http://www.jongware.com/idgrephelp.html) This is the same thing but for GREP.  
 - [Script UI for Dummies](http://www.kahrel.plus.com/indesign/scriptui.html) by the famous [Peter Kahrel](http://www.kahrel.plus.com). The ultimate guide on writing User Interfaces for Adobe.  
-- [DocHub](http://dochub.io/#javascript/) a searchable. Build with all that html5 goodness  
+- [DocHub](http://dochub.io/#javascript/) a searchable. Build with all that html5 goodness.
+- [Yearbook Machine ID API docs](http://yearbookmachine.github.io/indesign/), built with more html5 goodness
 
 ##Collections created for FHP by [fabiantheblind](https://github.com/fabiantheblind)  
 I include this because I can comment on most of this code. There is so many code out there in the world wide world of webs - I wouldn't know where to start. Go get'em tiger!  
