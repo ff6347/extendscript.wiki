@@ -1,4 +1,3 @@
-##Folder  
 Select a folder and get the path from it. (or something else)
 
     var myFolder = Folder.selectDialog ("Select a folder");
