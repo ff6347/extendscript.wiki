@@ -1,5 +1,5 @@
 Select a folder and get the path from it. (or something else)
-
+```js
     var myFolder = Folder.selectDialog ("Select a folder");
       if(myFolder != null){
         if(myFolder instanceof Folder){// <-- This is not really needed
@@ -9,3 +9,4 @@ Select a folder and get the path from it. (or something else)
         alert("name: " + myFolder.name);
         }
     }
+```
