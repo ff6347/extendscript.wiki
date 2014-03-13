@@ -10,9 +10,14 @@ These are some references to get you started. There are more but this is already
 
 - [aescripts.com](http://aescripts.com/) by Lloyd Alvarez and many many other authors over there  
 - [redefinery.com](http://www.redefinery.com/index.php) by Jeff Almasol  
+- [motionscript.com](http://www.motionscript.com) by Dan Ebberts  
 - [nabscripts.com](http://www.nabscripts.com/) by Charles Bordenave  
+- [Paul Tuersley](http://aescripts.com/authors/m-p/paul-tuersley/) @aescripts  
 - [crgreen.com](http://www.crgreen.com) by Christopher R. Green  
 - [The "After Effects CS6 Scripting Guide.pdf"](http://blogs.adobe.com/aftereffects/files/2012/06/After-Effects-CS6-Scripting-Guide.pdf?file=2012/06/After-Effects-CS6-Scripting-Guide.pdf) A very well written Documentation  
+- [mamoworld.com](http://mamoworld.com) by Andra & Mathias Möhl & Mario Wießner  
+- [Kevin Schires](http://aescripts.com/authors/f-l/kevin-schires/) @aescripts  
+- [Nik Ska](http://aescripts.com/authors/m-p/nik-ska/) @aescripts  
 
 ###InDesign  
 
@@ -51,7 +56,6 @@ These are some references to get you started. There are more but this is already
 - [aenhancers.com](http://aenhancers.com)  
 - Our Github [After Effects Scripting Organization](https://github.com/orgs/ae-scripting/) come join us  
 
-
 ##Books  
 
 ####InDesign mit JavaScript automatisieren  
@@ -61,8 +65,9 @@ Deutsche Übersetzung von Martin Fischer
 ISBN 978-3-89721-624-2  
 
 
-##Collections created for FHP by [fabiantheblind](https://github.com/fabiantheblind)  
-I include this because I can comment on most of this code. There is so many code out there in the world wide world of webs - I wouldn't know where to start. Go get'em tiger!  
+##Collections created for FHP
+by [me](https://github.com/fabiantheblind)  
+It include this because I can comment on most of this code.  
 
 - [FHP Typo Standard 1](http://fabiantheblind.github.com/theGrids/)  
 - [FHP Typo Standard 2](http://fabiantheblind.github.com/TypoStandard/)  
