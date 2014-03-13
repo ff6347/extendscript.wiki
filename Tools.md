@@ -11,13 +11,13 @@ I use the ESTK for fast script development. Sometimes it is a bit clunky and it 
 
 [[objmview.png]]  
 
-###[Sublime Text 2](http://www.sublimetext.com)  
+###[Sublime Text 2/3](http://www.sublimetext.com)  
 
 [[sublimetext.png]]  
 
 This is the smoothest, most extendable, well designed and charming text editor I've ever used. It can be used to write any language and is widely used by developers. So there are hundreds of extensions for it.  
 
-###[.chm on WIN](http://de.wikipedia.org/wiki/CHM_(Dateiformat)
+###[.chm on WIN](http://en.wikipedia.org/wiki/Microsoft_Compiled_HTML_Help)
 .chm its native WIN format [e.g. chm reader list](http://blog.kowalczyk.info/articles/chm-reader-viewer-for-windows.html)  
 
 ###[iChm on MAC](http://www.robinlu.com/ichm)  
