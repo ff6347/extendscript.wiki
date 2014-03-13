@@ -23,6 +23,7 @@
 ###ExtendScript  
 
 - [[Read In JSON From File And Eval]]  
+- [[Object Watch]]
 - [[Create And Read Files]]  
 - [[Includes JSX]]  
 - [[Folder]]

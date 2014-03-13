@@ -46,3 +46,5 @@ The `for(var key in object)` can be used to loop objects. Here the key is not bu
     }  
     alert(obj["a"]);
 ```
+
+see also [[Object Watch]] for a ExtendScript (and Mozilla JS) special move.
