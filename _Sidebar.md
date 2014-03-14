@@ -37,6 +37,7 @@
 ###InDesign  
 
 - [[app]]  
+- [[Colorbrewer]]  
 - [[Colors And Swatches]]  
 - [[Delay And View]]  
 - [[Documents]]  
