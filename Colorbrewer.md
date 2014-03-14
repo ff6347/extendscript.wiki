@@ -1,4 +1,4 @@
-[Colorbrewer](http://colorbrewer2.com/#) is a niche application for creating color schemas. It comes with an .ase (Adobe Swatch Exchange) export. The downside is this export creates cmyk swatches when importet to InDesign. So I wrote up a tiny helper.  
+[Colorbrewer](http://colorbrewer2.com/#) is a nice application for creating color schemas. It comes with an .ase (Adobe Swatch Exchange) export. The downside is this export creates cmyk swatches when importet to InDesign. So I wrote up a tiny helper.  
 Also I wanted to try the [Array.prototype.map](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/map) function. Unfortunatly it is not present in ExtendScript so I had to add it as prototype.  
 
 ```js
