@@ -27,6 +27,7 @@
 - [[Includes JSX]]  
 - [[Object Watch]]
 - [[Read In JSON From File And Eval]]  
+- [[XML]]
 
 ###[[Script UI]]  
 
