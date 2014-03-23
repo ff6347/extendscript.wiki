@@ -13,3 +13,13 @@ child.appendChild (otherchild);
 root.appendChild (child);
 $.writeln(root.toXMLString());
 ```
+
+The console result is:  
+
+```xml
+<root>
+  <achild number="12">
+    <something name="12"/>
+  </achild>
+</root>
+```
