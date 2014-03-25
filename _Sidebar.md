@@ -4,7 +4,7 @@
 - [[References And Links]]  
 - [[Tools]]  
 
-###JavaScript
+###[[JavaScript]]
 
 - [[Arrays]]  
 - [[Classes]]  
@@ -20,7 +20,7 @@
 - [[Variables And Operations]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
 
-###ExtendScript  
+###[[ExtendScript]]  
 
 - [[Create And Read Files]]  
 - [[Folder]]
