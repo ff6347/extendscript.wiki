@@ -39,8 +39,11 @@
 
 - tbd  
 
+###[[Illustrator]]  
 
-###InDesign  
+- tbd  
+
+###[[InDesign]]  
 
 - [[app]]  
 - [[Colorbrewer]]  
@@ -77,5 +80,4 @@
 - [[Text Find Locations]]  
 - [[Text]]  
 - [[Transformation Matricies]]  
-
 
