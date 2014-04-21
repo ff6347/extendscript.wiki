@@ -17,7 +17,6 @@
 - [[Loops]]  
 - [[Functions]]  
 - [[Recursive Functions]]  
-- [[The ID Scripting DOM]]  
 - [[Inspect Properties]]  
 
 ###ExtendScript  
@@ -36,6 +35,7 @@
 
 ###InDesign  
 
+- [[The ID Scripting DOM]]  
 - [[ExtendScript in InDesign]]  
 - [[app]]  
 - [[Documents]]  
