@@ -35,8 +35,7 @@
 
 ###InDesign  
 
-- [[The ID Scripting DOM]]  
-- [[ExtendScript in InDesign]]  
+- [[ExtendScript in InDesign Scripting DOM]]  
 - [[app]]  
 - [[Documents]]  
 - [[Pages And Margins]]  
