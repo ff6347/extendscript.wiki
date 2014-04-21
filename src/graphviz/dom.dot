@@ -1,0 +1,72 @@
+digraph {
+
+ node [shape=box];
+  edge [arrowhead = "halfopen", arrowsize=.5, color = black];
+    rankdir = LR; // Tells dot to draw the graph left-to-right
+
+  "app.documents[0]" -> Pages;
+  "app.documents[0]" -> Layers;
+  "app.documents[0]" -> Swatches;
+  activeDocument -> Layers;
+  activeDocument -> Pages -> Page -> TextFrames -> TextFrame -> Paragraphs;
+  activeDocument -> Swatches;
+  allPageItems -> Oval;
+  allPageItems -> Polygon;
+  allPageItems -> TextFrame;
+  Application -> activeDocument;
+  Application -> Books;
+  Application -> Documents;
+  Book -> Documents;
+  Books -> Book;
+  Characters -> Character;
+  Documents -> "app.documents[0]";
+  Documents -> "app.documents[1]";
+  Group -> Ovals;
+  Group -> Polygons;
+  Group -> Rectangles;
+  Group -> TextFrames;
+  Groups -> Group;
+  Images -> Image;
+  InsertionPoints -> InsertionPoint;
+  Layer -> AllGraphics;
+  Layer -> allPageItems;
+  Layers -> Layer;
+  Line -> InsertionPoints;
+  Lines -> Line;
+  Oval -> Images;
+  Ovals -> Oval;
+  Page -> AllGraphics;
+  Page -> allPageItems;
+  Page -> Groups;
+  Page -> Ovals;
+  Page -> Rectangles;
+  Page -> Stories;
+  Paragraph -> Characters;
+  Paragraph -> InsertionPoints;
+  Paragraph -> Lines;
+  Paragraph -> Words;
+  Paragraphs -> Paragraph;
+  Polygon -> Images;
+  Polygons -> Polygon;
+  Rectangle -> Images;
+  Rectangles -> Rectangle;
+  Stories -> Story;
+  Story -> Characters;
+  Story -> InsertionPoints;
+  Story -> Lines;
+  Story -> Paragraphs;
+  Story -> TextFrames;
+  Story -> Words;
+  Swatches -> Swatch;
+  TextFrame -> Characters;
+  TextFrame -> InsertionPoints;
+  TextFrame -> Lines;
+  TextFrame -> Ovals;
+  TextFrame -> Page;
+  TextFrame -> Polygons;
+  TextFrame -> Rectangles;
+  TextFrame -> Words;
+  Word -> InsertionPoints;
+  Words -> Word;
+
+}
