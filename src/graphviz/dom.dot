@@ -12,6 +12,7 @@ digraph {
   activeDocument -> Layers;
   activeDocument -> Hyperlinks;
   activeDocument -> characterStyles;
+  characterStyles -> characterStyle;
   activeDocument -> paragraphStyles;
   activeDocument -> objectStyles;
   activeDocument -> Links;
@@ -25,6 +26,14 @@ digraph {
   File -> parent;
   parent -> Folder;
 
+  Application -> findTextPreferences;
+   Application -> changeTextPreferences;
+  findTextPreferences -> findWhat;
+  changeTextPreferences -> changeTo;
+  changeTextPreferences -> appliedCharacterStyle;
+  appliedCharacterStyle -> characterStyle;
+  changeTextPreferences -> appliedFont;
+  changeTextPreferences -> fillColor;
   activeDocument -> Pages -> Page -> TextFrames -> TextFrame -> Paragraphs;
   activeDocument -> Stories;
   activeDocument -> Swatches;
