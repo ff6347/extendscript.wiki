@@ -16,7 +16,7 @@
 - [[Objects]]  
 - [[Output And Interaction]]  
 - [[Recursive Functions]]  
-- [[The ID Scripting DOM]]  
+- [[Inspect Properties]]  
 - [[Variables And Operations]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
 
@@ -45,6 +45,7 @@
 
 ###[[InDesign]]  
 
+- [[ExtendScript in InDesign Scripting DOM]]  
 - [[app]]  
 - [[Colorbrewer]]  
 - [[Colors And Swatches]]  
