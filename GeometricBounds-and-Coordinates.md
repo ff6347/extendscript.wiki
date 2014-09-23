@@ -1,5 +1,5 @@
-The property `geometricBounds` always expects an array of 4 numbers. This represents the points of the upper left corner and the lower right corner. Measured from the upper and the left edge of the page in basic setting. This can be changed in the `app.documents.item(0).viewPreferences.rulerOrigin` property.  
-**Important the y coordiante is defined before the x coordinate**  
+The property `geometricBounds` always expects an array of 4 numbers. This represents the points of the upper left corner and the lower right corner, measured from the upper and the left edge of the page in basic setting. This can be changed in the `app.documents.item(0).viewPreferences.rulerOrigin` property.  
+**Important the y coordinate is defined before the x coordinate.**  
 
 ```js
     var y1 = 0; // upper left  Y-Ccoordiante  
