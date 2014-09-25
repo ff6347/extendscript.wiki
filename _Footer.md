@@ -1,8 +1,12 @@
 This wiki is maintained by:  
 [fabiantheblind](http://fabiantheblind.github.com)  
-####Collaborators:  
+
+####Collaborators  
+
+----------
 
 Thanks to:  
+
 - [JohnDarnell](https://github.com/JohnDarnell) for fixing lots of typos. You are awesome.  
 
 Thanks to the students from the seminar for asking all those questions and making me start this wiki.    
