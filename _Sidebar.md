@@ -53,7 +53,6 @@
 - [[Documents]]  
 - [[Duplicate And Transform]]  
 - [[Export]]
-- [[ExtendScript in InDesign]]  
 - [[Fonts]]  
 - [[GeometricBounds and Coordinates]]  
 - [[Graphic Lines]]  
@@ -82,4 +81,8 @@
 - [[Text Find Locations]]  
 - [[Text]]  
 - [[Transformation Matricies]]  
+
+###[[Photoshop]]
+
+- [[Paste images into Photoshops active document]]  
 
