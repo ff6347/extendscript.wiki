@@ -8,7 +8,7 @@ __The first file called includeme.jsx__
 ```js
     // includeme.jsx
     /**
-     *  This file does not get execuded
+     *  This file does not get executed
      *  it only works together with
      *  inlcudehere.jsx and has to be next to it
      */
