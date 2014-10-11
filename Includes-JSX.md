@@ -10,7 +10,7 @@ __The first file called includeme.jsx__
     /**
      *  This file does not get executed
      *  it only works together with
-     *  inlcudehere.jsx and has to be next to it
+     *  includehere.jsx and has to be next to it
      */
     
     // store data in this file to keep your code tidy
