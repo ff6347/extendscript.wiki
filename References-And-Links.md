@@ -67,7 +67,7 @@ ISBN 978-3-89721-624-2
 
 ##Collections created for FHP
 by [me](https://github.com/fabiantheblind)  
-It include this because I can comment on most of this code.  
+I include this because I can comment on most of this code.  
 
 - [FHP Typo Standard 1](http://fabiantheblind.github.com/theGrids/)  
 - [FHP Typo Standard 2](http://fabiantheblind.github.com/TypoStandard/)  

@@ -2,7 +2,7 @@ digraph {
 
  node [shape=box];
   edge [arrowhead = "halfopen", arrowsize=.5, color = black];
-    rankdir = LR; // Tells dot to draw the graph left-to-right
+     rankdir = LR; // Tells dot to draw the graph left-to-right
 
   "app.documents[0]" -> Layers;
   "app.documents[0]" -> Pages;
@@ -12,6 +12,14 @@ digraph {
   activeDocument -> Layers;
   activeDocument -> Hyperlinks;
   activeDocument -> characterStyles;
+  activeDocument -> changeText;
+  TextFrame -> changeText;
+  Story -> changeText;
+  Paragraph -> changeText;
+  Word -> changeText;
+  Line -> changeText;
+  Character -> changeText;
+
   characterStyles -> characterStyle;
   activeDocument -> paragraphStyles;
   activeDocument -> objectStyles;
@@ -52,6 +60,7 @@ digraph {
   Books -> Book;
   Character -> appliedFont;
   Character -> appliedFont;
+  Character -> InsertionPoints;
   Characters -> Character;
   Documents -> "app.documents[0]";
   Documents -> "app.documents[1]";

@@ -19,8 +19,8 @@
             ]
         };
     
-      // we need a doc
-    // use pw and ph from data
+    // We need a doc.
+    // Use pw and ph from data.
     var doc = app.documents.add({
                 documentPreferences:{
                     pageHeight:data.ph,
@@ -28,14 +28,14 @@
                 }
         }); 
     
-    // the page is already there
+    // The page is already there.
     var page = doc.pages.item(0);
     
-    // create a graphicLine
+    // Create a graphicLine.
     
     var gl = page.graphicLines.add(); 
     
-    // loop thru the data.anchors
+    // Loop through the data.anchors.
     for(var i in data.anchors){
         var point = gl.paths[0].pathPoints[i];
         /**
@@ -63,15 +63,15 @@
 
 
 ```js
-    // based on this processing sketch by
-    // PhiLho
-    // http://forum.processing.org/topic/how-can-i-draw-this#25080000000995029
-    // the size of the page
+    // Based on this processing sketch by
+    // PhiLho:
+    // (http://forum.processing.org/topic/how-can-i-draw-this#25080000000995029)
+    // the size of the page:
     var ph= 150;
     var pw= 150;
     
-        // we need a doc
-      // use pw and phas size
+      // We need a doc.
+      // Use pw and phas size.
       var doc = app.documents.add({
                   documentPreferences:{
                       pageHeight:ph,
@@ -79,45 +79,52 @@
                   }
           }); 
       
-      // the page is already there
+      // The page is already there:
       var page = doc.pages.item(0);
-      // get the center of the page
+
+      // Get the center of the page:
       var cx = pw / 2;
       var cy = ph / 2;
-      // define the initial radius
+
+      // Define the initial radius:
       var init_rad = 0.9 *(pw / 2);
       var radius = init_rad;
-      //this is the amplitude fpr the disturb
+
+      // This is the amplitude for the disturb:
       var  amplitude = radius / 10;
      
-      // create a graphicLine
+      // Create a graphicLine:
       var gl = page.graphicLines.add(); 
-      var radians_angle; // this will hold the angle in radians
-      // !warning! 10 rounds made my InDesign Crash. Not enough Memory  
-      // if you need more rounds make bigger steps on the degree iterator
-      var rounds = 5; // how many rounds 
+      var radians_angle; // This will hold the angle in radians:
+      // !WARNING! 10 rounds made my InDesign Crash. Not enough Memory.  
+      // If you need more rounds, make bigger steps on the degree iterator:
+      var rounds = 5; // How many rounds? 
 
         
-    //~   we need to count the pathpoints.
-    //~   the first an second always exist in  a grapic line
+      //~   We need to count the pathpoints.
+      //~   The first an second always exist in  a grapic line.
       var count = 0;
       
-      // loop thru the data.anchors
+      // Loop through the data.anchors:
       
       for(var degrees = 0; degrees < 360*rounds; degrees++){
           
-          // calculate the degree to radians
+          // Calculate the degree to radians:
           radians_angle = ((degrees/360)%360) * 2 * Math.PI;
-        // get the point
+
+          // Get the point:
           var point = gl.paths[0].pathPoints[degrees];
-         // set the disturb to 0 if you want striaght lines
-        var disturb1 = amplitude * Math.sin(radians_angle * (Math.random()*(init_rad)/rounds)); 
-        // calc the position on the circle
-        var x1 = cx + (radius + disturb1) * Math.cos(radians_angle);
-        var y1 = cy + (radius + disturb1) * Math.sin(radians_angle);
+
+          // Set the disturb to 0 if you want straight lines:
+          var disturb1 = amplitude * Math.sin(radians_angle * (Math.random()*(init_rad)/rounds)); 
+
+          // Calc the position on the circle:
+          var x1 = cx + (radius + disturb1) * Math.cos(radians_angle);
+          var y1 = cy + (radius + disturb1) * Math.sin(radians_angle);
+
           /**
-           * a graphicLine always has 2 pathpoints
-           * so we need to add points only from the third index
+           * A graphicLine always has 2 pathpoints,
+           * so we need to add points only from the third index.
            * 
            */
           if(count < 2){

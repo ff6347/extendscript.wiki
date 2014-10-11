@@ -2,21 +2,21 @@
 
 ```js
     /**
-     *  Fonts can be a pain in the ***
-     *  You can call them by name, but than you have to be very precise
-     *  by writing their name in the script
-     *  an easier way is to call them by number
-     *  but there you will face problems when you activate or deacitvate fonts
-     *  because their numbers will change
+     *  Fonts can be a pain in the ***.
+     *  You can call them by name, but then you have to be very precise
+     *  by writing their name in the script.
+     *  An easier way is to call them by number
+     *  but there you will face problems when you activate or deactivate fonts
+     *  because their numbers will change.
      *  
      *  This script writes a list of all available fonts
-     *  on your system to the desktop
-     *  have a look into new file
-     *  the weight is separated by a TAB
-     *  if you want to call a font by the name
+     *  on your system to the desktop.
+     *  Have a look into new file.
+     *  The weight is separated by a TAB.
+     *  If you want to call a font by the name
      *  you have to write that TAB.
-     *  some IDEs translate TAB into for whitespaces
-     *  so be carful
+     *  Some IDEs translate the TAB character into four whitespaces
+     *  so be careful.
      *  
      */
     
@@ -35,20 +35,20 @@
     var txtFile = File("~/Desktop/id_fontslist.txt");
     
     if(!txtFile.exists){
-        // if the file does not exist create one
+        // If the file does not exist create one.
         txtFile = new File("~/Desktop/id_fontslist.txt");
     }else{
-        // if it exsists ask the user if it should be overwritten
-        var res = confirm ("The file already exists. Should I overwrite it", true,  "titleWINonly");
-        // if the user hits no stop the script
+        // If it exists, ask the user if it should be overwritten.
+        var res = confirm ("The file already exists. Should I overwrite it?", true,  "titleWINonly");
+        // If the user hits "no" stop the script.
         if(res != true){
             return;
             };
         };
     
-    var out;// our output
-    // we know already that the file exists
-    // but to be sure
+    var out;  // Our output.
+    // We know already that the file exists
+    // but to be sure...
     if( txtFile!='' ){   
           //Open the file for writing.   
           out = txtFile.open( 'e', undefined, undefined );
@@ -67,9 +67,9 @@
          txtFile.close();   
          txtFile.execute();  
         };
-    // this is more the C or C++ style
-    // but it is good for the console
-    // we know everything went fine
+    // This is more the C or C++ style
+    // but it is good for the console.
+    // We know everything went fine.
     return 0;
     };
 ```
