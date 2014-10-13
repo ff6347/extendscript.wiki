@@ -12,7 +12,7 @@
         // if the file does not exist create one
         write_file = new File(filepath);
       } else {
-        // if it exsists ask the user if it should be overwritten
+        // if it exists ask the user if it should be overwritten
         var res = confirm("The file already exists. Should I overwrite it", true, "titleWINonly");
         // if the user hits no stop the script
         if (res !== true) {
@@ -22,7 +22,7 @@
   
       var out; // our output
       // we know already that the file exist
-      // but to be shure
+      // but to be sure
       if (write_file !== '') {
         //Open the file for writing.
         out = write_file.open('w', undefined, undefined);
