@@ -7,7 +7,12 @@ This wiki is maintained by:
 
 Thanks to:  
 
-- [JohnDarnell](https://github.com/JohnDarnell) for fixing lots of typos. You are awesome.  
+- [JohnDarnell](https://github.com/JohnDarnell) for fixing lots of typos.  
+- [jsp](https://github.com/jsp) for fixing lots of typos.  
+
+You are awesome.  
+
+- [wridgers](https://github.com/wridgers) for adding more links.  
 
 Thanks to the students from the seminar for asking all those questions and making me start this wiki.    
 
