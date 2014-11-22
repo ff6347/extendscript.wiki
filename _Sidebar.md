@@ -26,7 +26,8 @@
 - [[Folder]]
 - [[Includes JSX]]  
 - [[Object Watch]]
-- [[Read In JSON From File And Eval]]  
+- [[Read In JSON From File And Eval]] !Deprecated. Eval is Evil  
+- [[Read In JSON From File And DONT Eval]]
 - [[XML]]
 
 ###[[Script UI]]  
