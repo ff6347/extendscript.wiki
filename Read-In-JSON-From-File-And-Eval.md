@@ -1,9 +1,13 @@
+Be aware. Eval is evil. Normally you should not do that. See 
+[This guide](http://aescripts.com/learn/After-Effects-Scripting-JSON-Tutorial/).  
+
+ 
 You need to have [this file](JSONString.json) next to the script file.  
 ```js
         /*
         author: @fabiantheblind
         This script shows how to read in a file and evaluate the
-        JSON STring from in there
+        JSON String from in there
         It needs the JSONString.json file to be next to the script
         !Achtung! eval is evil! Improper use of eval opens up your    
         code for injection attacks
