@@ -1,6 +1,7 @@
-Be aware. Eval is evil. Normally you should not do that. See 
-[This guide](http://aescripts.com/learn/After-Effects-Scripting-JSON-Tutorial/).  
+##DEPRECATED!
 
+Be aware. Eval is evil. Normally you should not do that. See 
+[This guide](http://aescripts.com/learn/After-Effects-Scripting-JSON-Tutorial/) and this [wiki page](https://github.com/fabiantheblind/extendscript/wiki/Read-In-JSON-From-File-And-DONT-Eval).  
  
 You need to have [this file](JSONString.json) next to the script file.  
 ```js
