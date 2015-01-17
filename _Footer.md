@@ -10,8 +10,6 @@ Thanks to:
 - [JohnDarnell](https://github.com/JohnDarnell) for fixing lots of typos.  
 - [jsp](https://github.com/jsp) for fixing lots of typos.  
 - [ltfschoen](https://github.com/ltfschoen) for fixing typos.  
-
-
 - [wridgers](https://github.com/wridgers) for adding more links.  
 
 Thanks to the students from the seminar for asking all those questions and making me start this wiki.    
