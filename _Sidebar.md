@@ -41,7 +41,7 @@
 
 ###[[Illustrator]]  
 
-- tbd  
+- [[Hide Items]]  
 
 ###[[InDesign]]  
 
