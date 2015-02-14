@@ -2,6 +2,7 @@ Hide items on layer.
 Written for [stackoverflow](http://stackoverflow.com/questions/28195462/illustrator-extendscript-hiding-paths/28208309#28208309).
 
 
+```js
     // this script needs a document with some pathItems
     var doc = app.activeDocument;
     // get the layer
@@ -26,3 +27,4 @@ Written for [stackoverflow](http://stackoverflow.com/questions/28195462/illustra
       redraw();
       item.hidden = !item.hidden; // hide it again
     }
+```
