@@ -1,9 +1,12 @@
 You can give pageItem a name by running this on a selected textframe:  
 
+```js
     app.selection[0].name = "bob";
+```
 
 to retrieve the textframe with the name "bob" you should do something like this:
 
+```js
     function get_named_item(page) {
       var named_item = null;
       for (var i = 0; i < page.allPageItems.length; i++) {
@@ -25,5 +28,7 @@ to retrieve the textframe with the name "bob" you should do something like this:
     } else {
       $.writeln(" :)");
     }
+```
 
 These names seem to be persistent. You can get it when you copy paste the item into a new doc and also when you restart InDesign.  
+_Written for [this](http://graphicdesign.stackexchange.com/questions/48419/why-does-grouping-or-moving-textboxes-break-the-script/48427?noredirect=1#comment68422_48427) stackexchange.com question._
