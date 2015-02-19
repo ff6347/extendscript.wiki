@@ -6,7 +6,6 @@ Written for [stackoverflow](http://stackoverflow.com/questions/28195462/illustra
     // this script needs a document with some pathItems
     var doc = app.activeDocument;
     // get the layer
-    var doc = app.activeDocument;
     var root = doc.layers[0];
     // just for testing purpose. Change the color
     var newRGBColor = new RGBColor();
