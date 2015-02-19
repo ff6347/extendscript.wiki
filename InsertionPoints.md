@@ -40,3 +40,12 @@
     rect_in_text.fit(FitOptions.CONTENT_TO_FRAME);
     };
 ```
+
+You can also paste the clipboard into an insertion point.  
+
+```js
+    var doc = app.activeDocument;
+    var ip = doc.stories[1].insertionPoints[0];
+    app.select(ip, SelectionOptions.REPLACE_WITH);
+    app.paste();
+```
