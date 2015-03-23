@@ -3,7 +3,7 @@ Take also a look into the [XMLElement Object](http://yearbookmachine.github.io/e
 
 ```js
     var main = function() {
-      // create yome xml and write it to file
+      // create some xml and write it to file
       var root = new XML("<root/>");
       var child = new XML("<child/>");
       child.@string = "Hello Attribute"; // jshint ignore:line
