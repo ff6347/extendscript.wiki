@@ -1,6 +1,7 @@
 Babysteps in creating xml files and import them into InDesign.  
 Take also a look into the [XMLElement Object](http://yearbookmachine.github.io/esdocs/#/InDesign/XMLElement).
 
+```js
     var main = function() {
       // create yome xml and write it to file
       var root = new XML("<root/>");
@@ -29,5 +30,6 @@ Take also a look into the [XMLElement Object](http://yearbookmachine.github.io/e
       }
     };
     main();
+```
 
 Written for [this stackoverflow question](http://stackoverflow.com/questions/29211201/access-xml-attribute-names-in-extendscript/).
