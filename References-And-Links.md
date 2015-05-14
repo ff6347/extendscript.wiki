@@ -9,7 +9,7 @@ These are some references to get you started. There are more but this is already
 ###ExtendScript Docs  
 
 - [Adobe ExtendScript API Documentation](https://github.com/grefel/extendscriptApiDoc) similar to 
-- [Yearbook Machine ID API docs](http://yearbookmachine.github.io/indesign/), built with more html5 goodness. by Yearbook Machine  
+- [Yearbook ID API docs](http://yearbook.github.io/esdocs/), built with more html5 goodness by Yearbook.  
 - [Jongware IDJS Help](http://www.jongware.com/idjshelp.html) by "the" Jongware. He hacked the ESTK and extracted all info as a neat .chm package.  
 
 
