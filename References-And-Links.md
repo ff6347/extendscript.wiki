@@ -6,6 +6,14 @@ These are some references to get you started. There are more but this is already
 - [DocHub](http://dochub.io/#javascript/) a searchable. Build with all that html5 goodness.
 - [the world wide world of webs. duh!](http://lmgtfy.com/?q=How+to+javascript)  
 
+###ExtendScript Docs  
+
+- [Adobe ExtendScript API Documentation](https://github.com/grefel/extendscriptApiDoc) similar to 
+- [Yearbook ID API docs](http://yearbook.github.io/esdocs/), built with more html5 goodness by Yearbook.  
+- [Jongware IDJS Help](http://www.jongware.com/idjshelp.html) by "the" Jongware. He hacked the ESTK and extracted all info as a neat .chm package.  
+
+
+
 ###After Effects  
 
 - [aescripts.com](http://aescripts.com/) by Lloyd Alvarez and many many other authors over there  
@@ -23,14 +31,12 @@ These are some references to get you started. There are more but this is already
 
 - [kahrel.plus.com](http://www.kahrel.plus.com) by "the" Peter Kahrel    
 - [Script UI for Dummies](http://www.kahrel.plus.com/indesign/scriptui.html) also by "the" Peter Kahrel. The ultimate guide on writing User Interfaces for Adobe.  
-- [Jongware IDJS Help](http://www.jongware.com/idjshelp.html) by "the" Jongware. He hacked the ESTK and extracted all info as a neat .chm package.  
 - [Jongware IDGrep Help](http://www.jongware.com/idgrephelp.html) This is the same thing but for GREP. Also by "the" ... *(Now that is getting old)*  
 - [indiscripts.com](http://www.indiscripts.com/) by Marc Autret  
 - [indesignsecrets.com](http://indesignsecrets.com) by ???
 - [indesign-faq.de](http://www.indesign-faq.de/) by Gerald Singelmann  
 - [indesignscript.de](http://www.indesignscript.de/linksammlungindesign.html) by Stefan Rakete
 - [basil.js](http://basiljs.ch/) by Ted Davis, Benedikt Groß and Ludwig Zeller Fantastic contributors of the project are: Philipp Adrian, Jörg Koch / Frank Weiprecht (be:screen GmbH) and Stefan (Landsbek 47Nord)  
-- [Yearbook Machine ID API docs](http://yearbookmachine.github.io/indesign/), built with more html5 goodness. by Yearbook Machine
 - The [InDesign Scripting SDK](http://www.adobe.com/devnet/indesign/sdk/eula_cs6.html) contains tons of examples. If you need more take a look into the [ID Scripting Documentation](http://www.adobe.com/devnet/indesign/documentation.html#idscripting)  
 
 

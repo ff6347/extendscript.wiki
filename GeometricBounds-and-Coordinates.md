@@ -2,10 +2,10 @@ The property `geometricBounds` always expects an array of 4 numbers. This repres
 **Important the y coordinate is defined before the x coordinate.**  
 
 ```js
-    var y1 = 0; // upper left  Y-Ccoordiante  
-    var x1 = 0; // upper left  X-Coordiante  
-    var y2 = 10; // lower right Y-Coordiante  
-    var x2 = 10; // lower right X-Coordiante  
+    var y1 = 0; // upper left  Y-Coordinate  
+    var x1 = 0; // upper left  X-Coordinate  
+    var y2 = 10; // lower right Y-Coordinate  
+    var x2 = 10; // lower right X-Coordinate  
     var geometricBounds = [ y1 , x1 , y2 , x2 ]  
 ```
 

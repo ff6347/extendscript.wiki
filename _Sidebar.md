@@ -41,11 +41,10 @@
 
 ###[[Illustrator]]  
 
-- tbd  
+- [[Hide Items]]  
 
 ###[[InDesign]]  
 
-- [[ExtendScript in InDesign Scripting DOM]]  
 - [[app]]  
 - [[Colorbrewer]]  
 - [[Colors And Swatches]]  
@@ -53,10 +52,12 @@
 - [[Documents]]  
 - [[Duplicate And Transform]]  
 - [[Export]]
+- [[ExtendScript in InDesign Scripting DOM]]  
 - [[Fonts]]  
 - [[GeometricBounds and Coordinates]]  
+- [[Get named pageItems]]
 - [[Graphic Lines]]  
-- [[Groups]]
+- [[Groups]]  
 - [[HSL Color Wheel]]  
 - [[Includes]]  
 - [[InsertionPoints]]  
@@ -70,6 +71,7 @@
 - [[Pathfinder]]  
 - [[Rectangles Ovals Polygons]]  
 - [[RulerOrigin]]  
+- [[Select words at insertionPoint]]
 - [[Simple Find And Change Grep with FC Query]]
 - [[Simple Find And Change Grep]]  
 - [[Simple Find And Change Text]]  
@@ -81,6 +83,7 @@
 - [[Text Find Locations]]  
 - [[Text]]  
 - [[Transformation Matricies]]  
+- [[XML creation and import]]  
 
 ###[[Photoshop]]
 
