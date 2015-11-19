@@ -9,7 +9,7 @@ got to [https://raw.githubusercontent.com/douglascrockford/JSON-js/master/json2.
 
 ```js
     #include "json2.js" // jshint ignore:line
-    var script_file = File($.fileName); // get the location of the scriptfile
+    var script_file = File($.fileName); // get the location of the script file
     var script_file_path = script_file.path; // get the path
 
     var file_to_read = File(script_file_path + "/JSONString.json");// but we want JSON
@@ -20,7 +20,7 @@ got to [https://raw.githubusercontent.com/douglascrockford/JSON-js/master/json2.
           file_to_read.open('r'); // open it
           content = file_to_read.read(); // read it
           my_JSON_object =  JSON.parse(content);// now evaluate the string from the file
-          alert(my_JSON_object.toSource()); // if it all went fine we have now a JSON Object insted of a string call length
+          alert(my_JSON_object.toSource()); // if it all went fine we have now a JSON Object instead of a string call length
           file_to_read.close(); // always close files after reading
           }else{
           alert("Bah!"); // if something went wrong

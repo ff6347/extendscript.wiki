@@ -1,5 +1,5 @@
 ###documents  
-Everything happens in `documents` it is something like the base container. You can acces the document in diffrent ways. Like so:  
+Everything happens in `documents` it is something like the base container. You can access the document in different ways. Like so:  
 
 
 
@@ -25,7 +25,7 @@ Everything happens in `documents` it is something like the base container. You c
 ```
 
 
-A document can be created with the values already set . This can be pretty handy but is hard to debug. You should always first test a property solo and than combine them in an object. So this code:
+A document can be created with the values already set. This can be pretty handy but is hard to debug. You should always first test a property solo and than combine them in an object. So this code:
 
 
 
@@ -130,6 +130,6 @@ Revert to last version:
 Close all open documents:  
 
 ```js
-    // Like Uncle Ben saz: "With great power comes great responsability!"
+    // Like Uncle Ben saz: "With great power comes great responsibility!"
     app.documents.everyItem().close(SaveOptions.NO);
 ```

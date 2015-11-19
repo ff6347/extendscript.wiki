@@ -3,7 +3,7 @@
 ```js
     /*
     author: @fabiantheblind
-    This script creates a graphicline in circles
+    This script creates a graphic line in circles
     based on this processing sketch by PhiLho
     http://forum.processing.org/topic/how-can-i-draw-this#25080000000995029
     the size of the page
@@ -36,12 +36,12 @@
       var radians_angle; // this will hold the angle in radians
       var rounds = 75; // how many rounds
         
-    //~   we need to count the pathpoints.
-    //~   the first an second always exist in  a grapic line
+    //~   we need to count the path points.
+    //~   the first an second always exist in  a graphic line
       var count = 0;
       var degree_step  = 4;
       
-      // loop thru the data.anchors
+      // loop through the data.anchors
       
       for(var degrees = 0; degrees < 360 *rounds; degrees+= (360/degree_step)){
           
@@ -49,13 +49,13 @@
           radians_angle = ((degrees/360)%360) * 2 * Math.PI;
         // get the point
           var point = gl.paths[0].pathPoints[count];
-         // set the disturb to 0 if you want striaght lines
+         // set the disturb to 0 if you want straight lines
         // calc the position on the circle
         var x1 = cx + (radius  ) * Math.cos(radians_angle);
         var y1 = cy + (radius  ) * Math.sin(radians_angle);
         radius-= 0.2;
           /**
-           * a graphicLine always has 2 pathpoints
+           * a graphicLine always has 2 path points
            * so we need to add points only from the third index
            * 
            */

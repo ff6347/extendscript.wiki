@@ -4,8 +4,8 @@ Achtung! Classes work in Javascript but the File object used is a Extendscript t
 ```js
     /**
      * This is a debugger class for creating files with infos about stuff
-     * @param {Boolean} dbg if true the debugger will be initalized
-     * @param {String} title the title in the debuginfo file
+     * @param {Boolean} dbg if true the debugger will be initialized
+     * @param {String} title the title in the debug info file
      * @param {Stirng} message An alert message can be set via DEebugger.message = "something"
      *
      *

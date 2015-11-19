@@ -1,5 +1,5 @@
 [[fittotf.png]]  
-This script fits a page to a textframe  
+This script fits a page to a text frame  
 ```js
     var doc = app.documents.add();
     var page = doc.pages.item(0);
@@ -33,7 +33,7 @@ The next script shows how many fun you can have with `pageItems`
     
     /**
      *  A document has always a page 
-     *  so we dont need to create one  
+     *  so we don't need to create one  
      */
     var page = doc.pages.item(0);
     // could also be 
@@ -85,7 +85,7 @@ Margins are the grid for your layout.
 ```
 
 
-Have a look at the tons of diffrent options and properties you can set. This script also creates a new layer and connects several textFrames.  
+Have a look at the tons of different options and properties you can set. This script also creates a new layer and connects several textFrames.  
 
 
 
@@ -127,7 +127,7 @@ Have a look at the tons of diffrent options and properties you can set. This scr
         }else{
         page = doc.pages[0]; // we are at index 0 take the existing page
         }
-        // apply a masterspread
+        // apply a master spread
         page.appliedMaster = doc.masterSpreads.item(0);
         // add a textFrame and push it into an array
         // for better handling
@@ -137,12 +137,12 @@ Have a look at the tons of diffrent options and properties you can set. This scr
         // Scripting Tutorial Hello World from the SDK
         frames[count].geometricBounds = myGetBounds(doc, page);
         // once again we have to check if we are at index 0
-        // because the textFrame 0 cant have a previous textfrmae
+        // because the textFrame 0 cant have a previous text frame
         // if we are not at 0 connect the actual textFrame with the previous  
         if(count != 0){
             frames[count].previousTextFrame = frames[count-1];
             }
-        // now we change the gutter on every second textframe
+        // now we change the gutter on every second text frame
         // just for the fun of it.
         // get the gutter from the page 
         // and give the textFrame the same margins
@@ -198,8 +198,8 @@ Have a look at the tons of diffrent options and properties you can set. This scr
         // how big are the steps
         doc.gridPreferences.baselineDivision = "15pt";
     
-    // lets create some masterspreads
-    var master_spread1 = doc.masterSpreads.item(0).pages.item(0);// edit the masterspreads
+    // lets create some master spreads
+    var master_spread1 = doc.masterSpreads.item(0).pages.item(0);// edit the master spreads
      
         master_spread1.marginPreferences.properties = {
             right:meta.right,
@@ -209,7 +209,7 @@ Have a look at the tons of diffrent options and properties you can set. This scr
             columnGutter:meta.gutter*2,
         };  
     
-    var master_spread2 = doc.masterSpreads.item(0).pages.item(1);//edit the other masterspred
+    var master_spread2 = doc.masterSpreads.item(0).pages.item(1);//edit the other master spread
     
         master_spread2.marginPreferences.properties = {
             right:meta.right,

@@ -39,7 +39,7 @@
     for(var i in data.anchors){
         var point = gl.paths[0].pathPoints[i];
         /**
-         * a graphicLine always has 2 pathpoints
+         * a graphicLine always has 2 path points
          * so we need to add points only from the third
          * anchor from the data object
          */
@@ -101,8 +101,8 @@
       var rounds = 5; // How many rounds? 
 
         
-      //~   We need to count the pathpoints.
-      //~   The first an second always exist in  a grapic line.
+      //~   We need to count the path points.
+      //~   The first an second always exist in  a graphic line.
       var count = 0;
       
       // Loop through the data.anchors:
@@ -123,7 +123,7 @@
           var y1 = cy + (radius + disturb1) * Math.sin(radians_angle);
 
           /**
-           * A graphicLine always has 2 pathpoints,
+           * A graphicLine always has 2 path points,
            * so we need to add points only from the third index.
            * 
            */

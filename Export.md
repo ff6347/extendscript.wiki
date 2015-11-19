@@ -3,7 +3,7 @@ Some ways to export files from InDesign:
 ###indd 2 idml  
 
 ```js
-// export indesign doc to idml
+// export InSesign doc to idml
 // tested on Mac OSX
 // this code is Public Domain
 //

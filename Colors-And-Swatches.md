@@ -64,7 +64,7 @@ That means you always have to create a swatch.
     
     var pg = doc.pages.item(0); // get the page
     var step = pw / cols.length; // calc the number of steps we have. one by color
-    // coordiantes
+    // coordinates
     var x1 = 0;
     var y1 = 0;
     var x2 = step;

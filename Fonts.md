@@ -15,7 +15,7 @@
      *  The weight is separated by a TAB.
      *  If you want to call a font by the name
      *  you have to write that TAB.
-     *  Some IDEs translate the TAB character into four whitespaces
+     *  Some IDEs translate the TAB character into four white spaces
      *  so be careful.
      *  
      */
@@ -26,12 +26,12 @@
         
     var list = new Array(); // a list
     
-    // loop thru the fonts and add their info in a list
+    // loop through the fonts and add their info in a list
     for (var i = 0; i < app.fonts.length;i++){
             list.push("app.fonts.item("+ String(i) +") --> " +app.fonts[i].name);
         };  // end loop
     
-    // get the textfile
+    // get the text file
     var txtFile = File("~/Desktop/id_fontslist.txt");
     
     if(!txtFile.exists){

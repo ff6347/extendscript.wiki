@@ -1,5 +1,5 @@
 ##Create Groups  
-coming soon…  
+coming soonish …  
 
 ##Find Groups
 Here you can see how to find groups in a document.  
@@ -25,7 +25,7 @@ This was written for this [stackoverflow](http://stackoverflow.com/questions/176
 // Alert all you have found:
   alert(
     "I found on page " + pg.name +"\n" + pg.textFrames.length +
-    " textframes\nOh and there are also " +
+    " text frames\nOh and there are also " +
     tf_ingroup_counter+ " hidden in groups."
   );
 ```

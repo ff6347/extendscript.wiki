@@ -7,7 +7,7 @@ This is Text Analysis with the InDesign build in Find And Change Options.
     */
     main();
     function main(){
-      // create doc, get page, add textframe
+      // create doc, get page, add text frame
         var the_text_to_analyse = "Ich bin Blindtext. Von Geburt an.\r"+
         "Es hat lange gedauert, bis ich begriffen habe,\r"+
         "was es bedeutet, ein blinder Text zu sein:\r"+
@@ -38,17 +38,17 @@ This is Text Analysis with the InDesign build in Find And Change Options.
       // set the doc size
      docpref.pageWidth = pw;
      docpref.pageHeight = ph;
-    // make a textframe
+    // make a text frame
       var tf = page.textFrames.add({geometricBounds:[12.7,12.7,ph-12.7,pw-12.7]});
       
       // add some placeholder text
       tf.contents = the_text_to_analyse;
     
       /*
-      It is important to empty the Find Chagne fields of the interface
+      It is important to empty the Find Change fields of the interface
       */
-      app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-      app.changeTextPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+      app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+      app.changeTextPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
       // some settings for FC
       app.findChangeTextOptions.includeFootnotes = true;
       app.findChangeTextOptions.includeHiddenLayers = false;
@@ -86,8 +86,8 @@ This is Text Analysis with the InDesign build in Find And Change Options.
             "count":result.length
           });
           doc.changeText();
-          app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-          app.changeTextPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+          app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+          app.changeTextPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
       }; // end loop
     
     result_list.sort(compare); // this is deep JS stuff

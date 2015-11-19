@@ -1,7 +1,7 @@
 ###textFrames  
 
 
-`textFrames` are the thing you will make extensive use of. So inspect them and their properties carfully. The script below loads the content of the selected file into a text frame. It also builds a document with a different size than the preset.
+`textFrames` are the thing you will make extensive use of. So inspect them and their properties carefully. The script below loads the content of the selected file into a text frame. It also builds a document with a different size than the preset.
 
 
 
@@ -44,7 +44,7 @@
     /**
      *  Lets work with text
      *  This is what we came here for? didn't we?
-     *  A textframe holds
+     *  A text frame holds
      *  paragraphs
      *  lines
      *  words
@@ -56,11 +56,11 @@
      *  a word has characters
      *  a line has words
      *  
-     *  you see yo can acces them in many diffrent ways
+     *  you see yo can access them in many different ways
      *  like this:
      */
     
-    // create doc, get page, add textframe
+    // create doc, get page, add text frame
     var doc = app.documents.add();
     var page = doc.pages[0];
     var docpref = doc.documentPreferences;
@@ -87,7 +87,7 @@
 
 
 ###Story  
-A story holds text from connected textFrames. That means that a story can have several textframes it is in. You can also manipulate the:  
+A story holds text from connected textFrames. That means that a story can have several text frames it is in. You can also manipulate the:  
 - paragraphs  
 - lines  
 - words  
@@ -119,7 +119,7 @@ Like in a textFrame. But that applies to all the content of all textFrames in th
     
     var page = doc.pages[0]; // get the page
     
-    // make some textframes
+    // make some text frames
     tf1 = page.textFrames.add({geometricBounds:[10,10,ph-10,(pw/2)- 10]});
     tf1.label = "Jimbo";// give them a label
     // you can label nearly everything
@@ -127,7 +127,7 @@ Like in a textFrame. But that applies to all the content of all textFrames in th
     tf2 = page.textFrames.add({geometricBounds:[10,(pw/2)+ 10,ph-10,pw-10]});
     tf2.label = "Milhouse";// another label
     
-    tf2.previousTextFrame = tf1; // conect the textFrames
+    tf2.previousTextFrame = tf1; // connect the textFrames
     // fill them with text
     tf1.contents = TextFrameContents.placeholderText;
     // now inspect them
@@ -169,13 +169,13 @@ Like in a textFrame. But that applies to all the content of all textFrames in th
 ```
 
 ###Overflow  
-How to detect overflow on textframes?  
+How to detect overflow on text frames?  
 [[overflow.png]]
 
 ```js
     /*
     this script centers a character on a page
-    and sizes him up until he fills the textframe
+    and sizes him up until he fills the text frame
     written by @fabiantheblind
     */
     
@@ -187,8 +187,8 @@ How to detect overflow on textframes?
                 }
             });
     /*    
-    create a textframe with a content and the 
-    textframe option set to 
+    create a text frame with a content and the 
+    text frame option set to 
     Center
     */
     
@@ -213,22 +213,22 @@ How to detect overflow on textframes?
     
     now lets get to the gist
     how to size up a character?
-    a textframe has a property overflows
+    a text frame has a property overflows
     so we scale up with a while loop until it overflows
-    than wie scale down until the overflow is gone
+    than we scale down until the overflow is gone
     */
     
-    var ptsz = firstPar.pointSize; // get the actual pointsize
+    var ptsz = firstPar.pointSize; // get the actual point size
     
     // a while loop 
-    // if the tf is not overlflowing scale up
+    // if the tf is not overflowing scale up
     while(tf.overflows == false){
             
         firstPar.pointSize = ptsz;
             ptsz++;
             }
     
-    // now he has overflow so scale down again until the overflow is gon
+    // now he has overflow so scale down again until the overflow is gone
     while(tf.overflows == true){
              ptsz--;
             firstPar.pointSize = ptsz;

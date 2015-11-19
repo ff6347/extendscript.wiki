@@ -100,7 +100,7 @@ Every object has lots of and different `properties`. You can look for them in th
         // fs means file system
         // tf means target folder
         var tf = newLocation.fsName;
-        // add the new file under the location to the filesystem
+        // add the new file under the location to the file system
         var txtFile =  new File( tf+"/" + fn + ".txt" ); 
     
       var out;

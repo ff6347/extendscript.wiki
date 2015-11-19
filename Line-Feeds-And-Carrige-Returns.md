@@ -2,9 +2,9 @@
 ```js
     /*
     author: @fabiantheblind
-    This script shows the diffrence between line feeds and carridge returns
+    This script shows the difference between line feeds and carriage returns
     or the answer to the question:
-    Why is there only one paragraph in the textfile i've loaded
+    Why is there only one paragraph in the text file I've loaded
     
     */
     

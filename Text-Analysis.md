@@ -1,4 +1,4 @@
-How can we detect the content of strings and words. This example usess just javascript build in functions to get a count for every word. You also should have a look into [RegExp](http://www.w3schools.com/jsref/jsref_obj_regexp.asp).
+How can we detect the content of strings and words. This example uses just javascript build in functions to get a count for every word. You also should have a look into [RegExp](http://www.w3schools.com/jsref/jsref_obj_regexp.asp).
 
 ```js
     /*
@@ -7,7 +7,7 @@ How can we detect the content of strings and words. This example usess just java
     */
     main();
     function main(){
-      // create doc, get page, add textframe
+      // create doc, get page, add text frame
       var doc = app.documents.add();
       var page = doc.pages[0];
       var docpref = doc.documentPreferences; // these are the prefs
@@ -57,9 +57,9 @@ How can we detect the content of strings and words. This example usess just java
                     delete copy[w];
                 }
             }
-             // if the counter is hier than 0 do something
+             // if the counter is higher than 0 do something
             if (myCount > 0) {
-                var a = new Object(); // greate an object called a
+                var a = {}; // create an object called a
                 a.value = original[i]; // add the text of the word
                 a.count = myCount; // add the count
                 compressed.push(a); // push into the return array

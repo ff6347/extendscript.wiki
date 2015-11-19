@@ -46,7 +46,7 @@
     x2 = x2 + step;
     // make a polygon
     var poly = page.polygons.add({geometricBounds:[y1,x1,y2,x2]});
-    // now we throw tem in an array
+    // now we throw them in an array
     var items = [rect,oval,poly];
     
     // load 3 images
@@ -54,7 +54,7 @@
     // this is an object to encapsulate all the 
     // communication with the user
     var comunication = messages(images.length, items.length);
-    // if the images dont fit the number of objects
+    // if the images don't fit the number of objects
     // stop the function
     if(images.length < items.length){
         comunication.wrong_num();
@@ -64,13 +64,13 @@
         }else if (images.length > items.length){
         comunication.check_diff();
     }
-    // loop our aray and do some stuff
+    // loop our array and do some stuff
     // the objects in the array have some
     // (seems like all) properties
     // in common.
     
     for(var i in items){
-        thing = items[i]; // isolate it we dont know what it is
+        thing = items[i]; // isolate it we don't know what it is
         thing.strokeWeight = 0; // set to no stroke
         thing.place(images[i]); // place one of the images
         thing.fit(FitOptions.CENTER_CONTENT); // fit it
@@ -128,8 +128,8 @@
                                 alert(this.build(false));
                                 }
                             }
-                        }/* close build function in object. IMPORTANT dont add an ";" */
-                    ; /* Close the obj objecct */
+                        }/* close build function in object. IMPORTANT don't add an ";" */
+                    ; /* Close the obj object */
                 return obj;
                 }
 ```

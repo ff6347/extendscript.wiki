@@ -1,6 +1,6 @@
 This script takes a peek into the layers.  
 It makes use of the printable option to make the layer invisible.
-It is **NOT** the visible option ( the tiny eye on the lyer panel).
+It is **NOT** the visible option (the tiny eye on the layer panel).
 have a deeper look into layers and their props here:  
 [http://jongware.mit.edu/idcs6js/pc_Layer.html](http://jongware.mit.edu/idcs6js/pc_Layer.html)  
   
@@ -11,14 +11,14 @@ have a deeper look into layers and their props here:
     /*
      This script takes a peek into the layers
      It makes use of the printable option to make the layer invisible
-     it is NOT the visible option ( the tiny eye on the lyer panel)
+     it is NOT the visible option (the tiny eye on the layer panel)
      have a deeper look into layers and their props here:
      http://jongware.mit.edu/idcs6js/pc_Layer.html
     */
     main();
     function main (){
     var redrawState = app.scriptPreferences.enableRedraw; // save the initial state 
-    app.scriptPreferences.enableRedraw = true; // enable redraw // seems not to wirk well
+    app.scriptPreferences.enableRedraw = true; // enable redraw // seems not to work well
         /*
         Lets create a nice document with lots of presets.
         To do that we define some variables for better handling
@@ -26,7 +26,7 @@ have a deeper look into layers and their props here:
     var pw = 200; // the PageHeight
     var ph = 200; // the PageWidth
     var gutter = 23; // the Gutter from the Margins to the page border
-    var columns_num = 3; // the columns in the layot
+    var columns_num = 3; // the columns in the layout
     var columns_gutter = 5;
     /* Create a doc with some properties */
     var doc = app.documents.add({
@@ -55,9 +55,9 @@ have a deeper look into layers and their props here:
     var first_layer = doc.layers.item(0); // get the first layer
     first_layer.name = "Printable Layer"; // rename it 
     /*
-    Add a textframe wit hsome properties
-    The textframe will be on the first layer.
-    Whenever you multiple layers the textfrmae will be created on the last used / active Layer
+    Add a text frame wit home properties
+    The text frame will be on the first layer.
+    Whenever you multiple layers the text frame will be created on the last used / active Layer
     Set or get the active Layer via:
     app.documents.item(0).activeLayer = app.documents.item(0).layers.item(X);
     */
@@ -84,7 +84,7 @@ have a deeper look into layers and their props here:
     second_layer.name = "Non Printable Layer"; // give it a name
     second_layer.printable = false; // now this layer wont show in the preview
     second_layer.textFrames.item(0).remove();// a layer has also a collection of textFrames lets remove the duplicated tf
-    alert("I will move the textframe to the non printable layer in 2 seconds"); // Talk a bit
+    alert("I will move the text frame to the non printable layer in 2 seconds"); // Talk a bit
     // set to preview  mode
     // all content of the non printable layer wont show
     app.activeWindow.screenMode = ScreenModeOptions.PREVIEW_TO_PAGE; 
@@ -92,11 +92,11 @@ have a deeper look into layers and their props here:
     all the following actions cant be seen by the user because they happen on a
     non displayed layer via the printable option NOT the visible option
     */
-    first_textframe.itemLayer = second_layer; // move the textframe
+    first_textframe.itemLayer = second_layer; // move the text frame
     first_textframe.contents = "Now You don't"; // add some text just for fun
     first_textframe.itemLayer = first_layer; // now move the tf back to the printable layer
     first_textframe.contents = "Now You see me!"; // change the content
-    app.scriptPreferences.enableRedraw = redrawState; // !Achtung! reset this to the inital state!
+    app.scriptPreferences.enableRedraw = redrawState; // !Achtung! reset this to the initial state!
     };
 ```
   
@@ -109,7 +109,7 @@ Written for this [graphicdesign.stackexchange.com](http://graphicdesign.stackexc
 ```js
         // this script saves the current doc as a new one (with prompt)
         // and removes all layers except for the one
-        // the user chooses in a dropdown
+        // the user chooses in a drop down
         // main function
         var main = function() {
           // if there is no doc

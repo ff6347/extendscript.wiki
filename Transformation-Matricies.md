@@ -31,7 +31,7 @@
     
     // STEP 2 define the document
     
-    var ps = 300; // the pagesize
+    var ps = 300; // the page size
     // create a new document with a width and a height
     var doc  = app.documents.add();
         doc.documentPreferences.properties = {pageWidth : ps, pageHeight : ps}; //  change the size of the page
@@ -55,7 +55,7 @@
     for(var i = 0; i < theText.length; i++){
         
         // calculate the ovals geometricBounds
-        // distFactor multiplied by i makes eac next circle smaller than the rest
+        // distFactor multiplied by i makes the next circle smaller than the rest
         var y1 = bounds + (i * distFactor); // from top the upper left point
         var x1 = bounds + (i * distFactor); // from left  the upper left point
         var y2 = ph - bounds - (i * distFactor); // from top  the lower right point
@@ -64,11 +64,11 @@
         //create a circle and put him into the array ovs
         ovs.push(p.ovals.add({geometricBounds:[y1,x1,y2,x2]}));
         
-        ovs[i].strokeWeight = 0;   // we dont want to see the circles
+        ovs[i].strokeWeight = 0;   // we don't want to see the circles
     
-        ovs[i].textPaths.add(); // add a textpath to the circle
+        ovs[i].textPaths.add(); // add a text path to the circle
     
-        // create some transformation Matricies
+        // create some transformation matrices
         var rotTM = app.transformationMatrices.add({counterclockwiseRotationAngle:( i*10)+180 });// rotate (the 180 is for getting the line start upwards)
         
         var hrShiftTM = app.transformationMatrices.add({horizontalTranslation:i*    distFactor});// transform horizontal
@@ -80,19 +80,19 @@
         
         // now connect the path with the previous one
         // this works with the second oval not the first
-        // also dont sclae the first circle
+        // also don't scale the first circle
         if(i > 0){
             ovs[i].textPaths[0].previousTextFrame = ovs[i-1].textPaths[0];
             ovs[i].transform(CoordinateSpaces.pasteboardCoordinates, AnchorPoint.   centerAnchor, vrScaleTM);
             ovs[i].transform(CoordinateSpaces.pasteboardCoordinates, AnchorPoint.   centerAnchor, hrScaleTM);
             }// close if i > 0
             
-            // apply the Transformation Matricies
+            // apply the Transformation matrices
             ovs[i].transform(CoordinateSpaces.pasteboardCoordinates, AnchorPoint.   centerAnchor, rotTM);      
             ovs[i].transform(CoordinateSpaces.pasteboardCoordinates, AnchorPoint.   centerAnchor, vrShiftTM);
             ovs[i].transform(CoordinateSpaces.pasteboardCoordinates, AnchorPoint.   centerAnchor, hrShiftTM);
             
-        }// close for loop i < lincense.length
+        }
     
         // STEP 5 add the text to the circles
     
@@ -106,7 +106,7 @@
     
     /**
      * Now comes the text editing part
-     * we will loop thru all ovals, textpaths and words and change their size and   font
+     * we will loop through all ovals, text paths and words and change their size and   font
      * 
      */
     
@@ -114,16 +114,16 @@
     var k = 0;
     while(k < ovs.length){
     
-        // start another loop for all textpaths on every oval
+        // start another loop for all text paths on every oval
         var j = 0;
         while(j < ovs[k].textPaths.length){
             
-            // start another loop for all words on every textpath on every oval
+            // start another loop for all words on every text path on every oval
             var i = 0;
             while(i < ovs[k].textPaths[j].words.length){
                 
-                // this is textediting
-                // this scales every word down depending on the number of words on  the textpath
+                // this is text editing
+                // this scales every word down depending on the number of words on  the text path
                 // it is called "MAPPING VALUES INTO RANGES"
                 var downScaleFactor = ((13/ovs[k].textPaths[j].words.length)*i);
                 ovs[k].textPaths[j].words.item(i).pointSize = 23 -  downScaleFactor;// could also bee--> Math.random()*10;

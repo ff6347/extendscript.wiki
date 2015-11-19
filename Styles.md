@@ -1,13 +1,13 @@
 ###Styles  
 
-Create styles with HTML tag names from an object. The obejct matches the InDesign DOM. So you can pass them to the `paragraphStyles.add()` method directly.  
+Create styles with HTML tag names from an object. The object matches the InDesign DOM. So you can pass them to the `paragraphStyles.add()` method directly.  
 
 ```js
 
 //Wrap it up in an anonymous function
 (function(thisObj) {
 
-  // paragraphstyle object
+  // paragraph style object
   // these will be passed directly to the paragraphStyles.add() method
   // so only use property names that exist in the ID DOM
   var parstyles = [{
@@ -38,7 +38,7 @@ Create styles with HTML tag names from an object. The obejct matches the InDesig
     "name": "link"
   }];
 
-  var doc = app.activeDocument; // current frontmost document
+  var doc = app.activeDocument; // current front most document
   var prevp = null; // the get the based on working
   // loop the parsytles
   for (var i = 0; i < parstyles.length; i++) {
@@ -58,7 +58,7 @@ Create styles with HTML tag names from an object. The obejct matches the InDesig
     prevp = p; // <-- set current to previous
   }
   // same here for the character styles
-  // but we dont set the basedOn feauture
+  // but we don't set the basedOn feature
   for (var j = 0; j < charstyles.length; j++) {
     var cexists = doc.characterStyles.itemByName(charstyles[j].name);
     if (cexists !== null) {
@@ -71,7 +71,7 @@ Create styles with HTML tag names from an object. The obejct matches the InDesig
 
 })(this);
 ```
-Style your text with nested styles. This scriptfile needs to be saved to work.
+Style your text with nested styles. This script file needs to be saved to work.
 
 
 

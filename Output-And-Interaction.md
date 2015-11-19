@@ -27,7 +27,7 @@
 ```js
     /*
     Interact with the user via
-    alerts, prompts and comfirms
+    alerts, prompts and confirms
     */
 
     var res = null;

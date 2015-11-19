@@ -1,4 +1,4 @@
- Loops are everywhere in programming. It is the one thing that
+Loops are everywhere in programming. It is the one thing that
 allows you to do infinite repetitions.
 So take some time to understand these constructs.
 They will be the base of most of your scripts  
@@ -42,7 +42,7 @@ Let's play with loops
     Now loop that array we created
     there are three parts in this for loop construct
     var index = 0; // this is our counter 
-    than folllows a condition
+    than follows a condition
     index < source_array.length
     as long as this is true we do the third part
     index = index + 1; // we increment the index by one
@@ -74,7 +74,7 @@ Let's play with loops
         }
     
     
-    // lets see what happend in the target array
+    // lets see what happened in the target array
     alert("Target array: "+target_array);
     
     // join the array again
@@ -85,7 +85,7 @@ Let's play with loops
 
 ```
 
-There is a diffrent kind of loop. The `while` loop. He does the same as every other loop but depends more on a condition than in/decreasing an index. Have a look at it:  
+There is a different kind of loop. The `while` loop. He does the same as every other loop but depends more on a condition than in/decreasing an index. Have a look at it:  
 
 ```js
     var highest_value = 20;

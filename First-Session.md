@@ -25,7 +25,7 @@ In the first session we will dive into the basics of javascript / extendscript f
 
 ###Intermediate (some programming experience)  
 
-- ID Scrpting Guide PDF (find it in the SDK)  
+- ID Scripting Guide PDF (find it in the SDK)  
 - provided examples  
 
 ###Advanced (experienced programmers)  

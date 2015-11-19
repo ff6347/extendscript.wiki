@@ -1,9 +1,9 @@
 
   
 ```js
-     // lets create some masterspreads
+     // lets create some master spreads
     var doc = app.documents.add();
-      var master_spread1_pg1 = doc.masterSpreads.item(0).pages.item(0);// edit the masterspreads
+      var master_spread1_pg1 = doc.masterSpreads.item(0).pages.item(0);// edit the master spreads
        
           master_spread1_pg1.marginPreferences.properties = {
               right: 12.7,
@@ -13,7 +13,7 @@
               columnGutter:5,
           };  
       
-      var master_spread1_pg2 = doc.masterSpreads.item(0).pages.item(1);//edit the other masterspred
+      var master_spread1_pg2 = doc.masterSpreads.item(0).pages.item(1);//edit the other master spread
       
           master_spread1_pg2.marginPreferences.properties = {
               right: 12.7,

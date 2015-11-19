@@ -3,10 +3,10 @@ This is a simple script that demonstrates how to use progress bars and have some
 ```js
     main(); // main function everything happens in here
     function main(){
-          var progress_win = new Window ("palette"); // creste new palette
+          var progress_win = new Window ("palette"); // create new palette
     var progress = progress_bar(progress_win, 2, 'Doing Something. Please be patient'); // call the pbar function
         delay(1); // wait a second
-          progress.value = progress.value+1; // update the progressbar
+          progress.value = progress.value+1; // update the progress bar
         delay(1); // wait another second
         progress.parent.close(); // close the palette
         return 0; // we are done

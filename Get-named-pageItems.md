@@ -1,10 +1,10 @@
-You can give pageItem a name by running this on a selected textframe:  
+You can give pageItem a name by running this on a selected text frame:  
 
 ```js
     app.selection[0].name = "bob";
 ```
 
-to retrieve the textframe with the name "bob" you should do something like this:
+to retrieve the text frame with the name "bob" you should do something like this:
 
 ```js
     function get_named_item(page) {

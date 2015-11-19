@@ -1,4 +1,4 @@
-Babysteps in creating xml files and import them into InDesign.  
+Baby steps in creating xml files and import them into InDesign.  
 Take also a look into the [XMLElement Object](http://yearbookmachine.github.io/esdocs/#/InDesign/XMLElement).
 
 ```js

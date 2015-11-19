@@ -19,8 +19,8 @@
       contents: the_text_to_change
   });
 
-  app.findGrepPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-  app.changeGrepPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+  app.findGrepPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+  app.changeGrepPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
 
   // this is like entering the find what text in the UI
   // app.findGrepPreferences.findWhat = "Hello World";

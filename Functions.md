@@ -15,7 +15,7 @@
     var b_string = "lets see how many characters I have!";
     res = calc_str_length (b_string);
     alert(res);
-    // you dont need this return thing here
+    // you don't need this return thing here
     // but it is cleaner that way
     // also have a look at the ESTK console
     return 0;

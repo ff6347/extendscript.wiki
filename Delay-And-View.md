@@ -1,7 +1,7 @@
 ```js
     /*
     This script shows some user interaction
-    It has a delay function and rsets the view prefs
+    It has a delay function and resets the view prefs
     
     */
     main();
@@ -86,24 +86,24 @@ This example is a bit extended and makes a show
     var page = doc.pages[0]; // this is the page
 
     /*
-    lets make a textframe that will hold our content
+    lets make a text frame that will hold our content
 
-    when InDesign is running a script it seems impossilbe to
-    show the content of a textframe. Thats why we need a workaround.
+    when InDesign is running a script it seems impossible to
+    show the content of a text frame. Thats why we need a workaround.
 
     We do as follows:
-    - create a textframe
+    - create a text frame
     - add the content
     - style the text
     - create a background that hides the frame
     - create outlines from the text without removing the original
-        createOutlines(FALSE == dont remove original)
+        createOutlines(FALSE == don't remove original)
     - than we bring that polygon to the front
-        so the textframe stays hidden but the outlines show
+        so the text frame stays hidden but the outlines show
 
     after 3 seconds we:
     - remove the polygon
-    - add new content the the textframe
+    - add new content the the text frame
     - createOutlines without deleting tf
     - move them to the front
     - show them 
@@ -199,17 +199,17 @@ This example is a bit extended and makes a show
 
     function scale_till_overflow(par){
 
-      var ptsz = par.pointSize; // get the actual pointsize
+      var ptsz = par.pointSize; // get the actual point size
 
     // a while loop 
-    // if the tf is not overlflowing scale up
+    // if the tf is not overflowing scale up
     while(par.parent.overflows == false){
             
         par.pointSize = ptsz;
             ptsz++;
             }
 
-    // now he has overflow so scale down again until the overflow is gon
+    // now he has overflow so scale down again until the overflow is gone
     while(par.parent.overflows == true){
              ptsz--;
             par.pointSize = ptsz;

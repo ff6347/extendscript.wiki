@@ -1,4 +1,4 @@
-Variables should have meaningfull names as in the examples below ;)
+Variables should have meaningful names as in the examples below ;)
 ####Variables  
 
 `var a = "Hello World!";//Strings`  

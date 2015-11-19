@@ -1,8 +1,8 @@
-    //Comments in english - please  
+    //Comments in English - please  
 
 ```js
     /* 
-    Variables should have meaningfull names
+    Variables should have meaningful names
     as in the examples below ;)
     */
 ```

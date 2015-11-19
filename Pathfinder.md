@@ -54,8 +54,8 @@ This example shows you how to use the pathfinder options.
     
     var page = doc.pages.item(0); // get the page
     /*    
-    create a textframe with a content and the 
-    textframe option set to 
+    create a text frame with a content and the 
+    text frame option set to 
     Center
     */
     
@@ -77,8 +77,8 @@ This example shows you how to use the pathfinder options.
                     };
     
     /*    
-    create a textframe with a content and the 
-    textframe option set to 
+    create a text frame with a content and the 
+    text frame option set to 
     Center
     */
     

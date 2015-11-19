@@ -1,6 +1,6 @@
 ###storing data in a target engine  
 
-Fo exchanging values between scripts you can make use of a `targetengine`, in which, while the program is active, data can be stored. This advanced solution can have many stumbling stones.  
+For exchanging values between scripts you can make use of a `targetengine`, in which, while the program is active, data can be stored. This advanced solution can have many stumbling stones.  
 
 Script one  
 

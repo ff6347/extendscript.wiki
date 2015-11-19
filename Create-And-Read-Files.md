@@ -4,7 +4,7 @@
     function main() {
   
       var randomname = Number(new Date());
-      // get the textfile
+      // get the text file
       var filepath = "~/Desktop/" + randomname + ".txt";
       var write_file = File(filepath);
   
@@ -35,7 +35,7 @@
       if (out !== false) {
         // loop the list and write each item to the file
         write_file.writeln("Hello World!");
-        // allways close files!
+        // always close files!
         write_file.close();
       }
   

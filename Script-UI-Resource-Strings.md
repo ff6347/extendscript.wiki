@@ -1,5 +1,5 @@
 Pre: This is some old documentation on resource strings I made in 2010. It is not finished yet. Also I abandoned it because resource strings are pretty hard to debug.  
-A better way to build UIs is to hardcode them. Have a look into Peter Kahrels [ScriptUI documentation](http://www.kahrel.plus.com/indesign/scriptui.html)  
+A better way to build UIs is to hard code them. Have a look into Peter Kahrels [ScriptUI documentation](http://www.kahrel.plus.com/indesign/scriptui.html)  
 
 #Global
 These properties can be set for any object. A list or a group or a button. 
@@ -42,7 +42,7 @@ $.writeln(w.g.btnone.bounds);
 $.writeln(w.g.btntwo.bounds);
 ```
 ####<div id="undefinedBounds">bounds undefined</div>
-As you see in the first example the buttons get the rectangular look when you define the bounds. If you don't do that you end up with the basic rounded button you know from most af the user interfaces. The size of the buttons then depends on the length of the `text` value
+As you see in the first example the buttons get the rectangular look when you define the bounds. If you don't do that you end up with the basic rounded button you know from most of the user interfaces. The size of the buttons then depends on the length of the `text` value
 <div id="buttons_img_02"><img src="buttons_02.png" alt="Xample UI">  </div>
 
 ```js
@@ -102,7 +102,7 @@ The `preferredSize` is defined in a `Dimension` object with 2 values `[width,hei
 
 
 In the next example the size of the checkbox and the size of a slider get set with `preferredSize`.
-The size of the space the slider takes get set, but the checkbox doesn't strech out the text to fill the gaps.
+The size of the space the slider takes get set, but the checkbox doesn't stretch out the text to fill the gaps.
 You can set the justification of the text but you can't fill the whole space.
 ```js
 	// ex global properties 04
@@ -130,7 +130,7 @@ You can set the justification of the text but you can't fill the whole space.
 	$.writeln(w.g.btnone.bounds);
 ```
 
-The following parts are some examples I wrote. But this is unfinished buisness.  
+The following parts are some examples I wrote. But this is unfinished business.  
 
 [[sliderpanel.png|align=center]]  
 
@@ -174,7 +174,7 @@ var res = "palette{text:'Hello',\
             preferredSize:[125,25]}\
             }";
 
-//Or separate the stng into it parts
+//Or separate the string into it parts
 
 //var pal = "palette{text:'Hello'}";
 

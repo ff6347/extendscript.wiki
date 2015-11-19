@@ -39,19 +39,19 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
     */
     var placeholder_text = create_placeholder(); // this si the placeholder text
     var result_of_doc_setup = basic_doc_setup(pw, ph, false, placeholder_text);
-    alert("This is the result of the doc setup function:"+ result_of_doc_setup); // have a look at the rsult of the setup   function
+    alert("This is the result of the doc setup function:"+ result_of_doc_setup); // have a look at the result of the setup   function
     /*
      separate the result of the setup function into
      single variables. for better handling
     */
     var doc = result_of_doc_setup[0]; // This is a doc
     var page = result_of_doc_setup[1]; // This is a page
-    var tFrame = result_of_doc_setup[2]; // this is our textframe
+    var tFrame = result_of_doc_setup[2]; // this is our text frame
     
     /*
     The next function uses the build in search options to find a user defined word
     and returns an object that looks like this
-    { "word":"Hello World", "position":[100,200] }wn and onspect the function with care
+    { "word":"Hello World", "position":[100,200] }wn and inspect the function with care
     the trick is to look for an objects
     
         var x = Object.horizontalOffset;
@@ -63,11 +63,11 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
     */
     var result_of_search = text_find_word(doc, "ich");
     
-    // lets have a detaild look
+    // lets have a detailed look
     
     // first use toSource() to get the object as string
     // split the string into an array by ","
-    // joind the string with a breakline
+    // joined the string with a break line
     // this is only for display
     alert(
       "This is the result of the search:\n"+ 
@@ -83,10 +83,10 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
     // create a circle on top of the page
     var origin = page.ovals.add();
     origin.geometricBounds = [ origin_y - radius,origin_x - radius ,origin_y + radius, origin_x + radius];
-    origin.fillColor = doc.swatches.item(3);/* Thats black on creation */
+    origin.fillColor = doc.swatches.item(3);/* That's black on creation */
     
     
-    // now loop thru the results and draw a line from every words location
+    // now loop through the results and draw a line from every words location
     // to the origin oval
     
     for(var i = 0; i < result_of_search.length;i++){
@@ -113,8 +113,8 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
     function text_find_word(the_doc, word_string){
     
     
-      app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-      app.changeTextPreferences = NothingEnum.nothing; // emptys the change to field!!!thats important!!!
+      app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+      app.changeTextPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
     
       var result = new Array(); // this will be our return value
     
@@ -141,7 +141,7 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
     
     /*
     This function creates a document with some preset vales
-    It also creates a textframe on page one
+    It also creates a text frame on page one
     
     **************ARGUMENTS**************
     page_width  Number
@@ -167,7 +167,7 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
               });
       /*    
       get the page
-      create a textframe with a the content
+      create a text frame with a the content
       */
     var page = doc.pages.item(0);
     var top = page.marginPreferences.top;
@@ -175,7 +175,7 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
     var right = page.marginPreferences.right;
     var bottom = page.marginPreferences.bottom;
     
-    // now make a textframe with the content of the argument text_frame_content
+    // now make a text frame with the content of the argument text_frame_content
     var tf = doc.pages.item(0).textFrames.add({
               geometricBounds:[top,left,page_height - bottom, page_width - right],
               contents: text_frame_content,

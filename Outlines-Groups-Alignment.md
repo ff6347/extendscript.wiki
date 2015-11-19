@@ -1,6 +1,6 @@
 ```js
     /*
-        This scipt create outlines from text
+        This script create outlines from text
         aligns some objects
         builds a group
     
@@ -42,7 +42,7 @@
     
     });
        
-    // create a textframe with a content "5" 
+    // create a text frame with a content "5" 
     var tf = doc.pages.item(0).textFrames.add({
             geometricBounds:[25,25,175,175],
             contents: "5"

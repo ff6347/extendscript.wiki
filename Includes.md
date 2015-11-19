@@ -67,10 +67,10 @@ Now the second file called includehere.jsx
     
     var gl = page.graphicLines.add(); 
     
-    // loop thru the data.anchors
+    // loop through the data.anchors
     for(var i in data.anchors){
         /**
-         * a graphicLine always has 3 pathpoints
+         * a graphicLine always has 3 path points
          * so we need to add points only from the third
          * anchor from the data object
          */

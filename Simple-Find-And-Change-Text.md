@@ -49,8 +49,8 @@ This script shows how to use InDesigns build in Find And Change options.
                     };
       
       
-      app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-      app.changeTextPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+      app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+      app.changeTextPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
       
           // some settings
           app.findChangeTextOptions.includeFootnotes = true;
@@ -72,8 +72,8 @@ This script shows how to use InDesigns build in Find And Change options.
               // and now hit the button
               doc.changeText();
               
-              app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-              app.changeTextPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+              app.findTextPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+              app.changeTextPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
       // we are done
     
 ```

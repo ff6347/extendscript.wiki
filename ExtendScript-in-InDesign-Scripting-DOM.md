@@ -75,7 +75,7 @@ Now lets have a quick look on how to use all the js in InDesign
     alert("closed last item named " + name);
     
     // use the following piece of code with care:
-    // Like Uncle Ben saz: "With great power comes great responsability!"
+    // Like Uncle Ben saz: "With great power comes great responsibility!"
     //~ app.documents.everyItem().close(SaveOptions.NO);    
 ```
 
@@ -83,7 +83,7 @@ Now lets have a quick look on how to use all the js in InDesign
 ```js
     /*
     As in javascript in the ID DOM everything is an object  
-    you can for example add a doc with a textframe on the first page with  
+    you can for example add a doc with a text frame on the first page with  
     */
 
     var aString = "Hello World!\rHello Dude. How are you?\rFine and you?";
@@ -113,6 +113,6 @@ Now lets have a quick look on how to use all the js in InDesign
     }
 ```
 
-You can think of the ID DOM as a flow chart. You can access the application and its options the docuemtns. the active document. All pages from a document and all textframes on a page. or all words in a line from a paragraph that is part of a story. This chart shows just a part of the interconnection. It is not automatically generated. Just written up from my head.  
+You can think of the ID DOM as a flow chart. You can access the application and its options the documents. the active document. All pages from a document and all text frames on a page. or all words in a line from a paragraph that is part of a story. This chart shows just a part of the interconnection. It is not automatically generated. Just written up from my head.  
 
 [![the dom](dom.png)](dom.png)

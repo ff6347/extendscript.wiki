@@ -15,7 +15,7 @@
             pageHeight:ph
     }});
     
-    // add a Textframe on page 1
+    // add a text frame on page 1
     var tf = doc.pages.item(0).textFrames.add({
         geometricBounds:[12.7,12.7,ph-12.7,pw - 12.7]
     });

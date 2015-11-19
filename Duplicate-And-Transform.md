@@ -22,7 +22,7 @@ With this piece of code you can generate patterns from Text.
     */
     var doc = result_of_doc_setup[0]; // This is a doc
     var page = result_of_doc_setup[1]; // This is a page
-    var tf = result_of_doc_setup[2]; // this is our textframe
+    var tf = result_of_doc_setup[2]; // this is our text frame
     tf.createOutlines(true); // make a polygon from the text
     
     /*
@@ -30,14 +30,14 @@ With this piece of code you can generate patterns from Text.
     once by duplicating the polygon and giving him a new location
     relative to its original
     
-    than we apply a transform with the matricies we created in the loop
+    than we apply a transform with the matrices we created in the loop
     there is also a option that is called transformAgain
     */
     for(var i = 10; i < ph - 20; i = i + 10){
     
       var dupe_poly = page.polygons.lastItem().duplicate(undefined,[0, i]);// this is a relative duplicate
     
-      // create some transfomr matrices
+      // create some transform matrices
       // var vertical_shift = app.transformationMatrices.add({horizontalTranslation: 10});// transform horizontal
       // var horizontal_shift = app.transformationMatrices.add({verticalTranslation: 35});// transform vertical
       var rotate = app.transformationMatrices.add({counterclockwiseRotationAngle:(5 + i)});// rotate 
@@ -49,7 +49,7 @@ With this piece of code you can generate patterns from Text.
     
     /*
     This function creates a document with some preset vales
-    It also creates a textframe on page one
+    It also creates a text frame on page one
     
     **************ARGUMENTS**************
     page_width  Number
@@ -75,7 +75,7 @@ With this piece of code you can generate patterns from Text.
               });
       /*    
       get the page
-      create a textframe with a the content
+      create a text frame with a the content
       */
     var page = doc.pages.item(0);
     var top = page.marginPreferences.top;
@@ -83,7 +83,7 @@ With this piece of code you can generate patterns from Text.
     var right = page.marginPreferences.right;
     var bottom = page.marginPreferences.bottom;
     
-    // now make a textframe with the content of the argument text_frame_content
+    // now make a text frame with the content of the argument text_frame_content
     var tf = doc.pages.item(0).textFrames.add({
               geometricBounds:[top,left,page_height - bottom, page_width - right],
               contents: text_frame_content,

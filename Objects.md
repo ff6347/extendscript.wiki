@@ -12,7 +12,7 @@
     var arr = ["a","b","c"]; var n = a.length;
 
     /*
-    Everyting is an object and has own properties and functions like
+    Everything is an object and has own properties and functions like
     the array.length or string.split("")
     
     You can also create your own objects that have functions

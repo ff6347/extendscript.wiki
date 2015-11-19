@@ -1,4 +1,4 @@
-Recursive functions are functions that call themselves. Beware! This can lead to inifinite loops. You have to make shure that there is a point where the script stops or your computer will crash. This is based [on that](http://javascript.about.com/library/blrecursive.htm).  
+Recursive functions are functions that call themselves. Beware! This can lead to infinite loops. You have to make sure that there is a point where the script stops or your computer will crash. This is based [on that](http://javascript.about.com/library/blrecursive.htm).  
   
 
 ```js
@@ -24,7 +24,7 @@ Recursive functions are functions that call themselves. Beware! This can lead to
     function recurs(p1,counter) {
       p1--;
       counter++;
-    // this si important if you dont check we will run into an infinite loop
+    // this is important if you don't check we will run into an infinite loop
       if (p1 <= 0) {
     $.writeln(counter);// write to console. Extendscript specific call
     meta.res = String("We are at the end of the recursion in " + counter +" loops"); // set the global

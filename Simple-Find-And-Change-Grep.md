@@ -5,7 +5,7 @@
     
     /*
     This is the text we are going to change
-    look at the double whitespaces and all that tab return stuff
+    look at the double white spaces and all that tab return stuff
     
     */
     var the_text_to_change = "An einem Morgen später Regenfälle\r\t"+
@@ -18,15 +18,15 @@
     var doc = app.documents.add(); // create a doc
     
     var tf = doc.pages.item(0).textFrames.add({
-        /* Make a textframe in the first page with that text */
+        /* Make a text frame in the first page with that text */
         geometricBounds:[12.7,12.7,297 - 12.7, 210 - 12.7],
         contents: the_text_to_change
     });
     
     
     
-    app.findGrepPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-    app.changeGrepPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+    app.findGrepPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+    app.changeGrepPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
     
         // some settings
         app.findChangeGrepOptions.includeFootnotes = true;
@@ -38,7 +38,7 @@
          var greps = [
              {"findWhat":"  +","changeTo":" "},//     Find all double spaces and replace with single spaces.
             {"findWhat":"\r ","changeTo":"\r"},//     Find all returns followed by a space And replace with single returns.
-            {"findWhat":" \r","changeTo":"\r"},//     Find all returns preceeded by a space and replace with single returns.
+            {"findWhat":" \r","changeTo":"\r"},//     Find all returns preceded by a space and replace with single returns.
             {"findWhat":"\t\t+","changeTo":"\t"},//     Find all double tab characters and replace with single tab characters.
             {"findWhat":"\r\t","changeTo":"\r"},//     Find all returns followed by a tab character and replace with single returns.
             {"findWhat":"\t\r","changeTo":"\r"}//     Find all tabs followed by a return character and replace with single returns.
@@ -53,8 +53,8 @@
             // and now hit the button
             doc.changeGrep();
             
-            app.findGrepPreferences = NothingEnum.nothing; // now empty the find what field!!!thats important!!!
-            app.changeGrepPreferences = NothingEnum.nothing; // empts the change to field!!!thats important!!!
+            app.findGrepPreferences = NothingEnum.nothing; // now empty the find what field!!! that's important!!!
+            app.changeGrepPreferences = NothingEnum.nothing; // empties the change to field!!! that's important!!!
         };
     // we are done
 ```

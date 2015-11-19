@@ -3,7 +3,7 @@
 ```js
     /*
     This script creates a 2 dimensional array to create a matrix
-    you can acces object by the number of the column or the row
+    you can access object by the number of the column or the row
     
      
             X----0----1----2----3----4----5----6----7
@@ -30,7 +30,7 @@
             |    |    |    |    |    |    |    |    |
     S       V    10   10   10    10  10   10   10   10
     
-    So you can acces the object in the upper left corner
+    So you can access the object in the upper left corner
     via:
     matrix[ 0][ 0] // upper left
     matrix[ 7][10] // is the lower right corner
@@ -89,10 +89,10 @@
         }
     
     
-    var X = 3; // this is how we now can select the opbjects
-    var Y = 5; // this is how we now can select the opbjects
-    alert("HI there I am the Object of the Type: " + matrix[X][Y].constructor.name+"\n"+
-     "at Matrix Coordiante:"+" X: " + X + "|| Y: " + Y);// set some properties
+    var X = 3; // this is how we now can select the objects
+    var Y = 5; // this is how we now can select the objects
+    alert("HI there I am the object of the type: " + matrix[X][Y].constructor.name+"\n"+
+     "at matrix coordinate:"+" X: " + X + "|| Y: " + Y);// set some properties
     
     matrix[X][Y].strokeWeight = 25;
     matrix[X][Y].strokeColor = doc.swatches[2];

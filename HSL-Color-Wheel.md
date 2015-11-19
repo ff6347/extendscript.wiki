@@ -49,7 +49,7 @@
         bottom:gutter
     };
     
-    var origin = [pw/2,ph/2]; // The origin of the graphicline:
+    var origin = [pw/2,ph/2]; // The origin of the graphic line:
     
     // Now lets loop over a circle:
     for(var degrees = 0; degrees < 360;degrees++ ){

@@ -3,7 +3,7 @@ These are some references to get you started. There are more but this is already
 ##People & Blogs & Projects & References  
 
 ###JavaScript
-- [DocHub](http://dochub.io/#javascript/) a searchable. Build with all that html5 goodness.
+- [DocHub](http://dochub.io/#javascript/) a search able reference. Build with all that html5 goodness.
 - [the world wide world of webs. duh!](http://lmgtfy.com/?q=How+to+javascript)  
 
 ###ExtendScript Docs  

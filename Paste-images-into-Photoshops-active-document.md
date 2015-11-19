@@ -14,7 +14,7 @@ Written for this stackoverflow
       var files = File.openDialog("Select your files to place", "*.*", true);
       if (files.length < 1 || files === null) {
         // abort
-        // nothing selected or canceld
+        // nothing selected or canceled
         return;
       } else {
         // got something
