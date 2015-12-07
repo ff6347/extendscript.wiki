@@ -30,7 +30,6 @@
 - [[Storing Data In A Target Engine]]  
 - [[Target an application]]
 - [[XML]]
-- [[XML creation and import]]  
 
 
 ###[[Script UI]]  
@@ -86,6 +85,8 @@
 - [[Text Find Locations]]  
 - [[Text]]  
 - [[Transformation Matricies]]  
+- [[XML creation and import]]  
+
 
 ###[[Photoshop]]
 
