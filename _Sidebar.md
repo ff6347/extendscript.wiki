@@ -22,6 +22,7 @@
 
 ###[[ExtendScript]]  
 
+- [[Bridge Talk]]  
 - [[Create And Read Files]]  
 - [[Folder]]
 - [[Includes JSX]]  
@@ -91,4 +92,3 @@
 ###[[Photoshop]]
 
 - [[Paste images into Photoshops active document]]  
-
