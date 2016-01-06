@@ -22,7 +22,8 @@
 
 ###[[ExtendScript]]  
 
-- [[Create And Read Files]]  
+- [[Create And Read Files]] 
+- [[File]] 
 - [[Folder]]
 - [[Includes JSX]]  
 - [[Object Watch]]
