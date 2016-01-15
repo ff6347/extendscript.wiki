@@ -8,7 +8,8 @@ var theFile = File(theFolder +"/"+ newName );
 doc.exportFile(ExportFormat.INDESIGN_MARKUP, theFile, false);
 ```Some ways to export files from InDesign:  
 
-###indd 2 idml  
+
+Save it right next to current active document.  
 
 ```js
 // export InSesign doc to idml
