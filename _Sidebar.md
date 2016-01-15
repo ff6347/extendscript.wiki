@@ -56,7 +56,6 @@
 - [[Delay And View]]  
 - [[Documents]]  
 - [[Duplicate And Transform]]  
-- [[Export]]
 - [[Export IDML]]
 - [[ExtendScript in InDesign Scripting DOM]]  
 - [[Fonts]]  
