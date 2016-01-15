@@ -1,3 +1,5 @@
+Export the current document to the desktop.  
+
 ```js
 var theFolder= "~/Desktop";
 // needs a active document
@@ -6,10 +8,12 @@ var aName = doc.name;
 var newName = aName.replace("indd","idml");
 var theFile = File(theFolder +"/"+ newName );
 doc.exportFile(ExportFormat.INDESIGN_MARKUP, theFile, false);
-```Some ways to export files from InDesign:  
+```
+
 
 
 Save it right next to current active document.  
+
 
 ```js
 // export InSesign doc to idml
@@ -24,7 +28,7 @@ if (!doc.saved) {
 // take the .indd's name and make a .idml from it
 var aName = doc.name;// get the name
 var newName = aName.replace("indd", "idml");// replace the indd to idml
-// crate a new FIle Object
+// crate a new File Object
 var theFile = File(File(doc.filePath).fsName + "/" + newName);
 // export
 doc.exportFile(ExportFormat.INDESIGN_MARKUP, theFile, false);
