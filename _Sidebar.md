@@ -57,6 +57,7 @@
 - [[Documents]]  
 - [[Duplicate And Transform]]  
 - [[Export]]
+- [[Export IDML]]
 - [[ExtendScript in InDesign Scripting DOM]]  
 - [[Fonts]]  
 - [[GeometricBounds and Coordinates]]  
