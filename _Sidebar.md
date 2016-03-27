@@ -89,6 +89,7 @@
 - [[Text Find Locations]]  
 - [[Text]]  
 - [[Transformation Matricies]]  
+- [[TransparencySettings]]  
 - [[XML creation and import]]  
 
 
