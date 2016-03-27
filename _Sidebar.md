@@ -75,6 +75,7 @@
 - [[Outlines Groups Alignment]]  
 - [[Pages And Margins]]  
 - [[Pathfinder]]  
+- [[Placeholder Text]]  
 - [[Rectangles Ovals Polygons]]  
 - [[RulerOrigin]]  
 - [[Select words at insertionPoint]]
