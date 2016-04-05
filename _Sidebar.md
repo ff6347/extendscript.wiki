@@ -92,6 +92,9 @@
 - [[TransparencySettings]]  
 - [[XML creation and import]]  
 
+###[[Basiljs]]  
+
+- tbd  
 
 ###[[Photoshop]]
 
