@@ -94,7 +94,7 @@
 
 ###[[Basiljs]]  
 
-- tbd  
+- [[Effects]]  
 
 ###[[Photoshop]]
 
