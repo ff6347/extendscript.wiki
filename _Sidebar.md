@@ -63,6 +63,7 @@
 - [[GeometricBounds and Coordinates]]  
 - [[Get named pageItems]]
 - [[Graphic Lines]]  
+- [[Group]]  
 - [[Groups]]  
 - [[HSL Color Wheel]]  
 - [[Includes]]  
