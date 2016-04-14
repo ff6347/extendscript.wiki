@@ -1,5 +1,31 @@
 ##Create Groups  
-coming soonish …  
+
+This shows how to add a group.
+
+```js
+// create adoc with some settings
+var doc = app.documents.add({
+  documentPreferences: {
+    pageHeight: 200,
+    pageWidth: 200
+  }
+});
+var page = doc.pages[0]; // get the page
+// add a rectangle
+var rect = page.rectangles.add({
+  geometricBounds: [50, 0, 150, 100],
+  fillColor: doc.swatches[3]
+});
+// add aoval
+var oval = page.ovals.add({
+  geometricBounds: [50, 100, 150, 200],
+  fillColor: doc.swatches[3]
+});
+
+var arr = [rect, oval]; // add them to an array
+var group = page.groups.add(arr); // create a group of them
+
+```
 
 ##Find Groups
 Here you can see how to find groups in a document.  
