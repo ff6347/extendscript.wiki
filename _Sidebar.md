@@ -95,6 +95,7 @@
 ###[[Basiljs]]  
 
 - [[Effects]]  
+- [[HEX to RGB And Sort]]  
 - [[Push Rotate Pop]]  
 
 ###[[Photoshop]]
