@@ -8,6 +8,7 @@ It currently sets random color for the images and only looks for rectangles. You
 
 instead. (if you also have images in ovals or polygons)
 
+Needs a document with some grayscale images on some pages.  
 
 ```js
 // the main function
