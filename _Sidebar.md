@@ -65,6 +65,7 @@
 - [[Graphic Lines]]  
 - [[Groups]]  
 - [[HSL Color Wheel]]  
+- [[Images]]  
 - [[Includes]]  
 - [[InsertionPoints]]  
 - [[Layers]]  
