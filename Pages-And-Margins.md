@@ -1,4 +1,4 @@
-[[fittotf.png]]  
+![](images/fittotf.png)  
 This script fits a page to a text frame  
 ```js
     var doc = app.documents.add();

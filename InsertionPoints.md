@@ -1,4 +1,4 @@
-[[insertionpoints.png]]  
+![](images/insertionpoints.png)  
 
 ```js
     /*

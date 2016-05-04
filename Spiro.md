@@ -1,4 +1,4 @@
-﻿[[spiro.png]]  
+﻿![](images/spiro.png)  
 ##Warning this code is a bit unstable, but nice ;)  
 ```js
     /*

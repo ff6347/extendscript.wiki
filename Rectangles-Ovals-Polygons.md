@@ -1,6 +1,6 @@
 ###rectangles, ovals and polygons  
 
-[[rect_oval_poly.png]]  
+![](images/rect_oval_poly.png)  
 
 
 

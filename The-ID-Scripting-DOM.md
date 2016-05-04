@@ -38,4 +38,4 @@ Now lets have a quick look on how to use all the js in InDesign
 
 You can think of the ID DOM  as a flow chart. You can access the application and its options the documents. the active document. All pages from a document and all text frames on a page. or all words in a line from a paragraph that is part of a story. This chart shows just a part of the interconnection.  
 
-[![the dom](images/dom.png)](images/dom.png)  
+[![the dom](images/dom.png)](images/dom.png)

@@ -1,6 +1,6 @@
 This example shows you how to use the pathfinder options.  
 
-[[pathfinder.png]]  
+![](images/pathfinder.png)  
 
 
 ```js

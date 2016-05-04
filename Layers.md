@@ -4,7 +4,7 @@ It is **NOT** the visible option (the tiny eye on the layer panel).
 have a deeper look into layers and their props here:  
 [http://jongware.mit.edu/idcs6js/pc_Layer.html](http://jongware.mit.edu/idcs6js/pc_Layer.html)  
   
-[[layers.png]]  
+![](images/layers.png)  
 
 ```js
     

@@ -1,4 +1,4 @@
-[[gline.png]]
+![](images/gline.png)
 
 ```js
     var data = {
@@ -57,9 +57,9 @@
             point.leftDirection = data.anchors[i];
         } 
 ```
-[[gl1.png]]  
+![](images/gl1.png)  
 
-[[gl2.png]]  
+![](images/gl2.png)  
 
 
 ```js

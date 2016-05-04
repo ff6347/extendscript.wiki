@@ -1,4 +1,4 @@
-[[color_wheel.png]]  
+![](images/color_wheel.png)  
 ```js
     /*
     This script shows how to use a nifty js color function that I've found here:

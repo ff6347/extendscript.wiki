@@ -1,5 +1,5 @@
 ###Find & Change Text  
-[[changetext.png]]  
+![](images/changetext.png)  
 This script shows how to use InDesigns build in Find And Change options.  
   
 

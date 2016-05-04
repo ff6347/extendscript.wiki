@@ -95,7 +95,7 @@ A story holds text from connected textFrames. That means that a story can have s
   
 Like in a textFrame. But that applies to all the content of all textFrames in the story.
 
-[[story.png]]
+![](images/story.png)
 
 
 
@@ -170,7 +170,7 @@ Like in a textFrame. But that applies to all the content of all textFrames in th
 
 ###Overflow  
 How to detect overflow on text frames?  
-[[overflow.png]]
+![](images/overflow.png)
 
 ```js
     /*

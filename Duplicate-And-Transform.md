@@ -1,6 +1,6 @@
 With this piece of code you can generate patterns from Text.  
 
-[[transform.png]]  
+![](images/transform.png)  
 
 ```js
     main();

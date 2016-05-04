@@ -22,7 +22,7 @@ The next example is a bit more extended. It uses InDesigns Find And Change Optio
 - [ID help on text, grep, object and glyph search](http://help.adobe.com/en_US/indesign/cs/using/WSFB3603CC-8D84-48d8-9F77-F3E0644CB0B6a.html)  
 - [grep search characters and tutorial by jongware](http://www.jongware.com/idgrephelp.html)  
   
-[[findloc.png]]  
+![](images/findloc.png)  
 
 
 ```js

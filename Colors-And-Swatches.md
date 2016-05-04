@@ -1,5 +1,5 @@
 ###colors and swatches  
-[[stripes.png]]
+![](images/stripes.png)
 > There's two types of colors in InDesign: named colors, and unnamed colors. Named colors show in the swatches panel, and unnamed colors don't.  
 > There's no way to apply a unnamed color directly via scripting.  
 [Harbs. Adobe Forums](http://forums.adobe.com/thread/1130305)  

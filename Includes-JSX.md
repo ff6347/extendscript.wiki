@@ -1,5 +1,5 @@
 ###includes  
-[[graphicline.png]]
+![](images/graphicline.png)
 To include files you need to save these to scripts with the mentioned names at the same location or it wont work.  
 __The first file called includeme.jsx__  
 

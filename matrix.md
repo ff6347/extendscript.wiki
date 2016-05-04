@@ -1,4 +1,4 @@
-[[images/matrix.png]]  
+![](images/matrix.png)  
 
 ```js
     /*
