@@ -55,6 +55,7 @@
 - [[Colorbrewer]]  
 - [[Colors And Swatches]]  
 - [[Delay And View]]  
+- [[Dialogs]]  
 - [[Documents]]  
 - [[Duplicate And Transform]]  
 - [[Export IDML]]
