@@ -43,7 +43,7 @@
 ###[[AfterEffects]]  
 
 - [[Render And System Call]]  
-- [[SouceText]]  
+- [[SourceText]]  
 - [[System Call]]  
 
 ###[[Illustrator]]  
