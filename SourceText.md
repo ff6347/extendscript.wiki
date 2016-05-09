@@ -5,7 +5,7 @@ A simple example that sets the `sourceText` property of a new layer each frame.
  * main function
  */
 var main = function() {
-  var txt = ['Hello - World', 'dog -cat', 'foo - bah']; // the text to add
+  var txt = ['Hello - World', 'dog - cat', 'foo - bah']; // the text to add
   app.beginUndoGroup('add source text'); // open a undo group
   var curComp = app.project.activeItem; // get the current comp
   // check if the curent active item is a comp
