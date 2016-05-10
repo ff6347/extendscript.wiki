@@ -1,7 +1,14 @@
 Pre: This is some old documentation on resource strings I made in 2010. It is not finished yet. Also I abandoned it because resource strings are pretty hard to debug.  
 A better way to build UIs is to hard code them. Have a look into Peter Kahrels [ScriptUI documentation](http://www.kahrel.plus.com/indesign/scriptui.html)  
 
-#Global
+## Target Engine
+These examples work fine when executed from ESTK. If you want to run them in other Adobe applications like AI or ID you need to define a `#targetengine 'foo-bah'` (name of your choice). This is like a session memory where the panel will live in. See also 
+
+- [[Storing Data In A Target Engine]]
+- [stackoverflow.com || hat-is-targetengine](http://stackoverflow.com/questions/14061690/what-is-targetengine)  
+
+
+## Global
 These properties can be set for any object. A list or a group or a button. 
 ##Properties
 ####<div id="active">active</div> <div id="bounds">bounds</div> <div id="enabled">enabled</div> <div id="helpTip">helpTip</div> <div id="text">text</div>
