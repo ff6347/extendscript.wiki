@@ -130,7 +130,7 @@ You can set the justification of the text but you can't fill the whole space.
 
 The following parts are some examples I wrote. But this is unfinished business.  
 
-[[sliderpanel.png|align=center]]  
+![](images/sliderpanel.png)    
 
 ```js
 	// ex global properties 07
