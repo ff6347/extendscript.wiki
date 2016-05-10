@@ -16,8 +16,7 @@ Some of these properties only work in combination with the group or window `orie
 For example in the following code the `bounds` of each button is set to `[x,y,width,heigt]` `[0,0,100,100]` but this would lay both of the buttons onto the same place. So the second button has to move over. so his bounds are finally` [114,2,214,102]`.
 Also the first button is not at `[0,0,100,100]` he is at `[4,2,104,102]` according to the `margin` and `spacing` of the `parent` element
 
-<div id="buttons_img_01"><img src="buttons_01.png" alt="Xample UI">  </div>
-
+![](images/buttons_01.png)  
 ```js
 // global properties 01
 // define the a window with 2 buttons string
@@ -43,8 +42,7 @@ $.writeln(w.g.btntwo.bounds);
 ```
 ####<div id="undefinedBounds">bounds undefined</div>
 As you see in the first example the buttons get the rectangular look when you define the bounds. If you don't do that you end up with the basic rounded button you know from most of the user interfaces. The size of the buttons then depends on the length of the `text` value
-<div id="buttons_img_02"><img src="buttons_02.png" alt="Xample UI">  </div>
-
+![](images/buttons_02.png)  
 ```js
 	// ex global properties 02
 	// no defined bounds
@@ -162,7 +160,7 @@ The following parts are some examples I wrote. But this is unfinished business.
 	w.show();
 ```
 
-[[ex05resstring.png|align=center]]  
+![](images/ex05resstring.png)    
 
 ```js
 // ex 05 basic window with resource string
@@ -182,7 +180,7 @@ var w = new Window(res);
 w.show();
 ```
 
-[[exfullblownresstring.png|align=center]]  
+![](images/exfullblownresstring.png)    
 
     {
     // the function that builds holds the full script
@@ -292,7 +290,7 @@ w.show();
     basic_panel(this); 
     }
 
-[[expropsresstring.png|align=center]]  
+![](images/expropsresstring.png)    
 
 ```js
 // ex button properties
@@ -321,7 +319,7 @@ $.writeln(w.g.btnone.bounds);
 $.writeln(w.g.btntwo.bounds);﻿
 ```
 
-[[helptipbutton.png|align=center]]  
+![](images/helptipbutton.png)    
 
 
 ```js
