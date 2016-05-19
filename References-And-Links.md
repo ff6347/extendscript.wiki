@@ -33,7 +33,8 @@ These are some references to get you started. There are more but this is already
 - [Script UI for Dummies](http://www.kahrel.plus.com/indesign/scriptui.html) also by "the" Peter Kahrel. The ultimate guide on writing User Interfaces for Adobe.  
 - [Jongware IDGrep Help](http://www.jongware.com/idgrephelp.html) This is the same thing but for GREP. Also by "the" ... *(Now that is getting old)*  
 - [indiscripts.com](http://www.indiscripts.com/) by Marc Autret  
-- [indesignsecrets.com](http://indesignsecrets.com) by ???
+- [indesignsecrets.com](http://indesignsecrets.com) by ???  
+- [indesignjs-resources](http://grefel.github.io/indesignjs-resources/) by Gregor Fellenz  
 - [indesign-faq.de](http://www.indesign-faq.de/) by Gerald Singelmann  
 - [indesignscript.de](http://www.indesignscript.de/linksammlungindesign.html) by Stefan Rakete
 - [basil.js](http://basiljs.ch/) by Ted Davis, Benedikt Groß and Ludwig Zeller Fantastic contributors of the project are: Philipp Adrian, Jörg Koch / Frank Weiprecht (be:screen GmbH) and Stefan (Landsbek 47Nord)  
