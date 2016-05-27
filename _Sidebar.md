@@ -60,6 +60,7 @@
 - [[Dialogs]]  
 - [[Documents]]  
 - [[Duplicate And Transform]]  
+- [[Event AfterSave]]  
 - [[Export IDML]]
 - [[ExtendScript in InDesign Scripting DOM]]  
 - [[Fonts]]  
