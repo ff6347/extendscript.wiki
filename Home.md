@@ -1,5 +1,7 @@
-Welcome to the extendscript.wiki!
-=================
+This wiki has moved to [https://github.com/ExtendScript/wiki/wiki](https://github.com/ExtendScript/wiki/wiki).  
+=======================
+
+
 This wiki is my personal documentation on Adobe Extendscript. A big part of it was created during a workshop @ [FH-Potsdam ;-⟩](http://design.fh-potsdam.de) project week 2012/13 "[Typography & Automation](http://fabiantheblind.github.io/Typography-And-Automation/)".  
 
 I will from time to time update on some topics, so stay tuned. You are also welcome to contribute. There are a lot of typos in there. Feel free to fix them. If you have a topic to add. Do it. If you have questions. Ask me.  
