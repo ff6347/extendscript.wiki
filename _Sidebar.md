@@ -4,7 +4,7 @@
 - [[References And Links]]  
 - [[Tools]]  
 
-###[[JavaScript]]
+### [[JavaScript]]
 
 - [[Arrays]]  
 - [[Classes]]  
@@ -20,7 +20,7 @@
 - [[Variables And Operations]]  
 - [Extended JavaScript Guide](https://github.com/airbnb/javascript#readme)  
 
-###[[ExtendScript]]  
+### [[ExtendScript]]  
 
 - [[Bridge Talk]]  
 - [[Create And Read Files]]  
@@ -35,23 +35,23 @@
 - [[XML]]
 
 
-###[[Script UI]]  
+### [[Script UI]]  
 
 - [[Progress And Delay]]  
 - [[Script UI Event Listener]]  
 - [[Script UI Resource Strings]]  
 
-###[[AfterEffects]]  
+### [[AfterEffects]]  
 
 - [[Render And System Call]]  
 - [[SourceText]]  
 - [[System Call]]  
 
-###[[Illustrator]]  
+### [[Illustrator]]  
 
 - [[Hide Items]]  
 
-###[[InDesign]]  
+### [[InDesign]]  
 
 - [[app]]  
 - [[Colorbrewer]]  
@@ -97,12 +97,12 @@
 - [[TransparencySettings]]  
 - [[XML creation and import]]  
 
-###[[Basiljs]]  
+### [[Basiljs]]  
 
 - [[Effects]]  
 - [[HEX to RGB And Sort]]  
 - [[Push Rotate Pop]]  
 
-###[[Photoshop]]
+### [[Photoshop]]
 
 - [[Paste images into Photoshops active document]]  
