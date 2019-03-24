@@ -102,7 +102,7 @@ There is a different kind of loop. The `while` loop. He does the same as every o
     alert("Our result is: "+ aNumber);
 ```
 
-####Looping Objects  
+#### Looping Objects  
 The third kind of loop the `for(var key in object)` can be used to loop objects. Here the key is not can be an index. Important is it also can be the name of a property. Don't use these loops an Arrays! Have a look at this [stackoverflow](http://stackoverflow.com/questions/1107681/javascript-hiding-prototype-methods-in-for-loop)  
 
 ```js
@@ -121,7 +121,7 @@ The third kind of loop the `for(var key in object)` can be used to loop objects.
     alert(obj["a"]);
 ```
 
-####Strange Looping  
+#### Strange Looping  
 You can also create for loops like the following one. But you wont see this very often.  
 
 ```js
