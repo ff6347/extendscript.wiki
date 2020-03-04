@@ -16,7 +16,7 @@ Save it right next to current active document.
 
 
 ```js
-// export InSesign doc to idml
+// export the InDesign document to .idml
 // tested on Mac OSX
 // this code is Public Domain
 //
